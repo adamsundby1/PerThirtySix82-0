@@ -2,8 +2,8 @@ import { Check, Sparkles } from 'lucide-react';
 import { TEAM_BY_ID } from '../data/nbaTeams';
 import { NBA_ERAS, checkRainbowConstraint } from '../utils/campaigns';
 
-export default function RainbowChecklist({ roster }) {
-  const status = checkRainbowConstraint(roster, TEAM_BY_ID);
+export default function RainbowChecklist({ roster, slotEras = null }) {
+  const status = checkRainbowConstraint(roster, TEAM_BY_ID, slotEras);
 
   return (
     <div className="border-2 border-[#2a3b73] bg-[#080c1d]/95 overflow-hidden">
@@ -13,7 +13,7 @@ export default function RainbowChecklist({ roster }) {
         <div className="space-y-1.5">
           <div className="flex items-center gap-1.5 text-[10px] font-pixel uppercase tracking-wider text-pink-300">
             <Sparkles className="w-3.5 h-3.5" />
-            <span>RAINBOW CHECKLIST • 4 ERAS</span>
+            <span>RAINBOW CHECKLIST • 5 YEAR BUCKETS</span>
           </div>
           <div className="flex flex-wrap items-center gap-1.5">
             {NBA_ERAS.map((era) => {

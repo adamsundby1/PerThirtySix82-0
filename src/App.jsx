@@ -14,9 +14,11 @@ import { isPlayerEligibleForSlot, simulateSeason } from './utils/seasonSim';
 import {
   ERA_BY_ID,
   GAME_MODES,
+  formatStintYears,
   generateRainbowSlotEras,
   loadCampaignProgress,
   saveCampaignCompletion,
+  stintMatchesEra,
 } from './utils/campaigns';
 
 const INITIAL_ROSTER = {
@@ -37,13 +39,12 @@ function hasAnyPlayableSlot(teamId, rosterState, slotEras) {
   return ROSTER_SLOTS.some((slot) => {
     if (rosterState[slot.id]) return false;
     const reqEra = slotEras ? slotEras[slot.id] : null;
-    return nbaPlayers.some(
-      (p) =>
-        !draftedNames.has(p.name) &&
-        (!reqEra || p.era === reqEra) &&
-        p.teams.some((t) => t.teamId === teamId) &&
-        isPlayerEligibleForSlot(p, slot.id)
-    );
+    return nbaPlayers.some((p) => {
+      if (draftedNames.has(p.name)) return false;
+      if (!isPlayerEligibleForSlot(p, slot.id)) return false;
+      const stint = p.teams.find((t) => t.teamId === teamId);
+      return stintMatchesEra(stint, reqEra);
+    });
   });
 }
 
@@ -254,10 +255,10 @@ export default function App() {
     }
 
     const requiredEraId = rainbowSlotEras ? rainbowSlotEras[targetSlotId] : null;
-    if (requiredEraId && matchedPlayer.era !== requiredEraId) {
+    if (requiredEraId && !stintMatchesEra(teamStint, requiredEraId)) {
       const eraMeta = ERA_BY_ID[requiredEraId];
       handleInvalidAttempt(
-        `${matchedPlayer.name} (${matchedPlayer.era}) doesn't match ${eraMeta.label} (${eraMeta.sublabel}) locked to ${targetSlotId}!`
+        `${matchedPlayer.name} played for ${currentTeam.shortName} ${formatStintYears(teamStint)}, which doesn't overlap ${eraMeta.label} (${eraMeta.sublabel}) locked to ${targetSlotId}!`
       );
       return;
     }
@@ -341,7 +342,7 @@ export default function App() {
             />
 
             {activeMode === GAME_MODES.RAINBOW_RUN && (
-              <RainbowChecklist roster={roster} />
+              <RainbowChecklist roster={roster} slotEras={rainbowSlotEras} />
             )}
 
             <RosterBoard

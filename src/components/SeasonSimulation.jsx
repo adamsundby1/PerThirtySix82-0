@@ -10,7 +10,7 @@ import {
   XCircle,
 } from 'lucide-react';
 import { TEAM_BY_ID } from '../data/nbaTeams';
-import { GAME_MODES, MODE_META } from '../utils/campaigns';
+import { GAME_MODES, MODE_META, formatStintYears } from '../utils/campaigns';
 import { buildSpoilerFreeShareText } from '../utils/seasonSim';
 
 export default function SeasonSimulation({
@@ -343,8 +343,8 @@ export default function SeasonSimulation({
                 {simResult.mode === GAME_MODES.RING_RUN && simResult.playoffs?.summary}
                 {simResult.mode === GAME_MODES.RAINBOW_RUN &&
                   (simResult.campaignUnlocked
-                    ? `82-0 + All 4 Eras + ${simResult.rainbowStatus.divisionCount} Divisions cleared!`
-                    : `Record: ${simResult.wins}-${simResult.losses} • Eras: ${simResult.rainbowStatus.erasCovered.length}/4 • Divisions: ${simResult.rainbowStatus.divisionCount}/4.`)}
+                    ? `82-0 + All 5 Year Eras + ${simResult.rainbowStatus.divisionCount} Divisions cleared!`
+                    : `Record: ${simResult.wins}-${simResult.losses} • Eras: ${simResult.rainbowStatus.erasCovered.length}/5 • Divisions: ${simResult.rainbowStatus.divisionCount}/4.`)}
               </div>
             </div>
           </div>
@@ -531,7 +531,7 @@ export default function SeasonSimulation({
                   <th className="pb-2">SLOT</th>
                   <th className="pb-2">TEAM</th>
                   <th className="pb-2">PLAYER</th>
-                  <th className="pb-2">ERA</th>
+                  <th className="pb-2">YEARS</th>
                   <th className="pb-2 text-right">OVR</th>
                   <th className="pb-2 text-right">PPG</th>
                   <th className="pb-2 text-right">RPG</th>
@@ -541,6 +541,7 @@ export default function SeasonSimulation({
               <tbody className="divide-y divide-[#151e3e]">
                 {simResult.playerStats.map((ps) => {
                   const t = TEAM_BY_ID[ps.teamId];
+                  const stint = ps.player.teams.find((x) => x.teamId === ps.teamId);
                   return (
                     <tr key={ps.slotId} className="text-slate-200">
                       <td className="py-3 font-pixel text-[#facc15]">{ps.slotId}</td>
@@ -553,7 +554,7 @@ export default function SeasonSimulation({
                         </span>
                       </td>
                       <td className="py-3 font-pixel text-white">{ps.player.name}</td>
-                      <td className="py-3 text-slate-400">{ps.player.era}</td>
+                      <td className="py-3 text-slate-400">{formatStintYears(stint)}</td>
                       <td className="py-3 text-right font-bold text-[#facc15]">{ps.rating}</td>
                       <td className="py-3 text-right font-bold">{ps.ppg}</td>
                       <td className="py-3 text-right text-slate-300">{ps.rpg}</td>

@@ -4,6 +4,7 @@ import {
   MODE_META,
   checkRainbowConstraint,
   simulatePlayoffs,
+  stintMatchesEra,
 } from './campaigns.js';
 
 const POS_ORDER = ['PG', 'SG', 'SF', 'PF', 'C'];
@@ -95,11 +96,10 @@ export function computeOptimalDraft(dealtTeams, allPlayers, roster, slotEras = n
       const list = [];
       for (const player of allPlayers) {
         if (!isPlayerEligibleForSlot(player, slotId)) continue;
-        if (requiredEra && player.era !== requiredEra) continue;
         const stint = player.teams.find((t) => t.teamId === teamId);
-        if (stint) {
-          list.push({ player, teamId, rating: stint.rating });
-        }
+        if (!stint) continue;
+        if (requiredEra && !stintMatchesEra(stint, requiredEra)) continue;
+        list.push({ player, teamId, rating: stint.rating });
       }
       list.sort((a, b) => b.rating - a.rating || a.player.name.localeCompare(b.player.name));
       candidates[teamId][slotId] = list.slice(0, 6);
@@ -488,7 +488,7 @@ export function simulateSeason(
   const optimal =
     dealtTeams && allPlayers ? computeOptimalDraft(dealtTeams, allPlayers, roster, slotEras) : null;
 
-  const rainbowStatus = checkRainbowConstraint(roster, TEAM_BY_ID);
+  const rainbowStatus = checkRainbowConstraint(roster, TEAM_BY_ID, slotEras);
   const playoffs =
     mode === GAME_MODES.RING_RUN
       ? simulatePlayoffs(teamOvr, wins, dealtTeams || [])
@@ -562,7 +562,7 @@ export function buildSpoilerFreeShareText(simResult) {
     }
   } else if (simResult.mode === GAME_MODES.RAINBOW_RUN && simResult.rainbowStatus) {
     extraLines.push(
-      `🌈 Rainbow: ${simResult.rainbowStatus.erasCovered.length}/4 Eras • ${simResult.rainbowStatus.divisionCount}/4 Divisions`
+      `🌈 Rainbow: ${simResult.rainbowStatus.erasCovered.length}/5 Eras • ${simResult.rainbowStatus.divisionCount}/4 Divisions`
     );
   }
 

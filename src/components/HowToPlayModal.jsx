@@ -40,7 +40,7 @@ export default function HowToPlayModal({
             <ul className="text-slate-400 space-y-1">
               <li><strong className="text-sky-300">Quick Play:</strong> 6 random spins. No duplicates.</li>
               <li><strong className="text-emerald-300">Perfect Run:</strong> Pick a team (Round 1 locked) and go 82-0.</li>
-              <li><strong className="text-pink-300">Rainbow Run:</strong> Go 82-0 with all 4 Eras (Classic, 90s, 2000s–10s, Modern) &amp; 4+ NBA Divisions.</li>
+              <li><strong className="text-pink-300">Rainbow Run:</strong> Go 82-0 with 5 year-locked slots (Pre-1990, &apos;90s, 2000s, 2010s, 2020s — matching each player&apos;s years on that team) &amp; 4+ NBA Divisions.</li>
               <li><strong className="text-[#facc15]">Ring Run:</strong> Qualify for the playoffs &amp; win 4 tough Best-of-7 series to claim the Ring.</li>
             </ul>
           </div>

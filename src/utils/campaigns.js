@@ -23,7 +23,7 @@ export const MODE_META = {
   [GAME_MODES.RAINBOW_RUN]: {
     id: GAME_MODES.RAINBOW_RUN,
     label: 'Rainbow Run',
-    shortDesc: 'All 4 eras + 4 divisions & go 82-0',
+    shortDesc: 'All 5 year eras + 4 divisions & go 82-0',
     accent: '#ec4899',
   },
   [GAME_MODES.RING_RUN]: {
@@ -35,17 +35,83 @@ export const MODE_META = {
 };
 
 export const NBA_ERAS = [
-  { id: 'Classic', label: 'Classic', shortLabel: 'Classic', sublabel: 'Pre-1990', color: '#f59e0b' },
-  { id: '90s', label: "'90s", shortLabel: '90s', sublabel: '1990–1999', color: '#ef4444' },
-  { id: '2000s-2010s', label: '2000s–10s', shortLabel: '00s-10s', sublabel: '2000–2019', color: '#38bdf8' },
-  { id: 'Modern', label: 'Modern', shortLabel: '2020s', sublabel: '2020s+', color: '#a855f7' },
+  {
+    id: 'pre1990',
+    label: 'Pre-1990',
+    shortLabel: 'Pre-90',
+    sublabel: 'Before 1990',
+    startYear: 1946,
+    endYear: 1989,
+    color: '#f59e0b',
+  },
+  {
+    id: '1990s',
+    label: "'90s",
+    shortLabel: '90s',
+    sublabel: '1990–1999',
+    startYear: 1990,
+    endYear: 1999,
+    color: '#ef4444',
+  },
+  {
+    id: '2000s',
+    label: '2000s',
+    shortLabel: '00s',
+    sublabel: '2000–2009',
+    startYear: 2000,
+    endYear: 2009,
+    color: '#22c55e',
+  },
+  {
+    id: '2010s',
+    label: '2010s',
+    shortLabel: '10s',
+    sublabel: '2010–2019',
+    startYear: 2010,
+    endYear: 2019,
+    color: '#38bdf8',
+  },
+  {
+    id: '2020s',
+    label: '2020s',
+    shortLabel: '20s',
+    sublabel: '2020 & later',
+    startYear: 2020,
+    endYear: 2026,
+    color: '#a855f7',
+  },
 ];
 
 export const ERA_BY_ID = Object.fromEntries(NBA_ERAS.map((e) => [e.id, e]));
 
 /**
- * Randomly assigns the 4 NBA eras to 4 of the 6 roster slots, leaving 2 slots unrestricted.
- * Returns a map: { PG: 'Classic' | null, SG: ..., SF: ..., PF: ..., C: ..., '6TH': ... }
+ * Checks whether a specific team stint overlaps with a year-based era bucket.
+ * E.g. a 1998-2012 stint on a team matches '1990s', '2000s', and '2010s' for that team.
+ */
+export function stintMatchesEra(teamStint, eraId) {
+  if (!eraId) return true;
+  if (!teamStint) return false;
+  const era = ERA_BY_ID[eraId];
+  if (!era) return true;
+  const ranges = teamStint.ranges || [[teamStint.from, teamStint.to]];
+  return ranges.some(([from, to]) => to >= era.startYear && from <= era.endYear);
+}
+
+export function getStintEraIds(teamStint) {
+  if (!teamStint) return [];
+  return NBA_ERAS.filter((era) => stintMatchesEra(teamStint, era.id)).map((e) => e.id);
+}
+
+export function formatStintYears(teamStint) {
+  if (!teamStint) return '';
+  if (teamStint.ranges && teamStint.ranges.length > 1) {
+    return teamStint.ranges.map(([f, t]) => (f === t ? `${f}` : `${f}–${String(t).slice(-2)}`)).join(', ');
+  }
+  return teamStint.from === teamStint.to ? `${teamStint.from}` : `${teamStint.from}–${teamStint.to}`;
+}
+
+/**
+ * Randomly assigns the 5 year-based eras to 5 of the 6 roster slots, leaving 1 slot unrestricted.
  */
 export function generateRainbowSlotEras() {
   const slotIds = ['PG', 'SG', 'SF', 'PF', 'C', '6TH'];
@@ -117,34 +183,73 @@ export function saveCampaignCompletion(mode, teamId) {
 
 /**
  * Clean, isolated Rainbow Run constraint validator.
- * Requires:
- *  - At least 1 player from each of the 4 NBA eras (Classic, 90s, 2000s-2010s, Modern)
- *  - At least 4 distinct NBA divisions across the 6 roster picks
+ * Checks:
+ *  - Every year-based era bucket (Pre-1990, 90s, 2000s, 2010s, 2020s) can be satisfied
+ *    by a distinct pick's team stint (and respects slotEras if provided).
+ *  - At least 4 distinct NBA divisions across the 6 roster picks.
  */
-export function checkRainbowConstraint(roster, teamById = TEAM_BY_ID) {
-  const picks = Object.values(roster).filter(Boolean);
-  const erasCoveredSet = new Set();
+export function checkRainbowConstraint(roster, teamById = TEAM_BY_ID, slotEras = null) {
+  const entries = Object.entries(roster).filter(([, pick]) => Boolean(pick));
+  const picks = entries.map(([, pick]) => pick);
   const divisionsCoveredSet = new Set();
+  const erasHitSet = new Set();
 
-  for (const pick of picks) {
-    if (pick.player?.era) {
-      erasCoveredSet.add(pick.player.era);
+  for (const [slotId, pick] of entries) {
+    const stint = pick.player?.teams?.find((t) => t.teamId === pick.teamId);
+    const matchedEras = getStintEraIds(stint);
+    const lockedEra = slotEras ? slotEras[slotId] : null;
+    if (lockedEra) {
+      if (stintMatchesEra(stint, lockedEra)) erasHitSet.add(lockedEra);
+    } else {
+      for (const eid of matchedEras) erasHitSet.add(eid);
     }
+
     const team = teamById[pick.teamId];
     if (team?.division) {
       divisionsCoveredSet.add(team.division);
     }
   }
 
+  // Verify distinct picks can cover all 5 eras (bipartite check when slotEras not passed)
+  let allErasSatisfied = false;
+  if (slotEras) {
+    const requiredLocked = Object.entries(slotEras).filter(([, era]) => Boolean(era));
+    allErasSatisfied =
+      picks.length === 6 &&
+      requiredLocked.every(([slotId, reqEra]) => {
+        const pick = roster[slotId];
+        if (!pick) return false;
+        const stint = pick.player?.teams?.find((t) => t.teamId === pick.teamId);
+        return stintMatchesEra(stint, reqEra);
+      });
+  } else {
+    const eraIds = NBA_ERAS.map((e) => e.id);
+    const pickStints = picks.map((p) => p.player?.teams?.find((t) => t.teamId === p.teamId));
+    const usedPicks = new Set();
+    const matchEra = (eIdx) => {
+      if (eIdx === eraIds.length) return true;
+      for (let i = 0; i < pickStints.length; i++) {
+        if (usedPicks.has(i)) continue;
+        if (stintMatchesEra(pickStints[i], eraIds[eIdx])) {
+          usedPicks.add(i);
+          if (matchEra(eIdx + 1)) return true;
+          usedPicks.delete(i);
+        }
+      }
+      return false;
+    };
+    allErasSatisfied = picks.length === 6 && matchEra(0);
+  }
+
   const requiredEras = NBA_ERAS.map((e) => e.id);
-  const missingEras = requiredEras.filter((era) => !erasCoveredSet.has(era));
-  const erasCovered = requiredEras.filter((era) => erasCoveredSet.has(era));
+  const erasCovered = requiredEras.filter((id) => erasHitSet.has(id));
+  const missingEras = requiredEras.filter((id) => !erasHitSet.has(id));
   const divisionsCovered = Array.from(divisionsCoveredSet);
   const requiredDivisions = 4;
 
   const passed =
     picks.length === 6 &&
-    missingEras.length === 0 &&
+    allErasSatisfied &&
     divisionsCovered.length >= requiredDivisions;
 
   return {
@@ -160,9 +265,6 @@ export function checkRainbowConstraint(roster, teamById = TEAM_BY_ID) {
 
 /**
  * Simulates the 4-round NBA Playoffs (Best-of-7) for Ring Run mode.
- * Tuned to be noticeably harder than going 82-0: requires 42+ regular season wins
- * to qualify, heavily penalizes sub-96 OVR teams in later rounds, and pits the
- * Finals contender against a ~97.4 OVR juggernaut.
  */
 export function simulatePlayoffs(teamOvr, regularSeasonWins, draftedTeamIds = []) {
   if (regularSeasonWins < 42) {
@@ -182,7 +284,6 @@ export function simulatePlayoffs(teamOvr, regularSeasonWins, draftedTeamIds = []
     { name: 'NBA Finals', short: 'FINALS', baseOppOvr: 98.2, steepPenalty: 1.0 },
   ];
 
-  // Pick 4 distinct playoff opponents
   const oppPool = NBA_TEAMS.filter((t) => !draftedTeamIds.includes(t.id));
   const fallbackPool = oppPool.length >= 4 ? oppPool : NBA_TEAMS;
   const shuffledOpps = [...fallbackPool].sort(() => Math.random() - 0.5);
@@ -196,7 +297,6 @@ export function simulatePlayoffs(teamOvr, regularSeasonWins, draftedTeamIds = []
     const opp = shuffledOpps[r % shuffledOpps.length];
     const oppOvr = Number((cfg.baseOppOvr + (Math.random() * 0.8 - 0.4)).toFixed(1));
 
-    // Sub-96 teams face steep playoff pressure; 96+ still fight tight 7-game odds
     const gatePenalty = teamOvr < 96 ? (96 - teamOvr) * cfg.steepPenalty : 0;
     const effectivePlayoffOvr = teamOvr - gatePenalty;
 
@@ -204,7 +304,6 @@ export function simulatePlayoffs(teamOvr, regularSeasonWins, draftedTeamIds = []
     let oppWins = 0;
     const games = [];
 
-    // Best of 7 (2-2-1-1-1 home court format if teamOvr >= oppOvr)
     const higherSeed = regularSeasonWins >= 58;
     const homePattern = higherSeed
       ? [true, true, false, false, true, false, true]

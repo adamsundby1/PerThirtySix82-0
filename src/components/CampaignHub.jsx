@@ -59,7 +59,7 @@ export default function CampaignHub({
       id: GAME_MODES.RAINBOW_RUN,
       title: 'Rainbow Run',
       count: rainbowCount,
-      desc: 'Hit all 4 NBA eras + 4+ divisions and finish 82-0.',
+      desc: 'Hit all 5 year buckets (Pre-1990 through 2020s) + 4+ divisions and finish 82-0.',
       icon: Sparkles,
       barType: 'rainbow',
       badgeColor: 'text-pink-400',

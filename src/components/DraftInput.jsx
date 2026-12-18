@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { AlertCircle, Check, CornerDownLeft, ShieldAlert } from 'lucide-react';
 import { ROSTER_SLOTS } from '../data/nbaTeams';
-import { ERA_BY_ID } from '../utils/campaigns';
+import { ERA_BY_ID, formatStintYears, stintMatchesEra } from '../utils/campaigns';
 import { getSingleAutofillMatch, normalizeText } from '../utils/playerSearch';
 import { isPlayerEligibleForSlot } from '../utils/seasonSim';
 
@@ -40,7 +40,7 @@ export default function DraftInput({
   const requiredEraId = selectedSlot && slotEras ? slotEras[selectedSlot] : null;
   const requiredEraMeta = requiredEraId ? ERA_BY_ID[requiredEraId] : null;
 
-  // Filter eligible players for the rolled team, selected slot, era lock (if any), and not yet drafted
+  // Filter eligible players for rolled team, selected slot, and team-stint overlap with requiredEraId
   const eligiblePlayers = useMemo(() => {
     if (!currentTeam || !selectedSlot) return [];
     const draftedNames = new Set(
@@ -49,19 +49,24 @@ export default function DraftInput({
         .map((pick) => pick.player.name)
     );
 
-    return allPlayers.filter(
-      (player) =>
-        !draftedNames.has(player.name) &&
-        player.teams.some((t) => t.teamId === currentTeam.id) &&
-        isPlayerEligibleForSlot(player, selectedSlot) &&
-        (!requiredEraId || player.era === requiredEraId)
-    );
+    return allPlayers.filter((player) => {
+      if (draftedNames.has(player.name)) return false;
+      if (!isPlayerEligibleForSlot(player, selectedSlot)) return false;
+      const stint = player.teams.find((t) => t.teamId === currentTeam.id);
+      if (!stint) return false;
+      return stintMatchesEra(stint, requiredEraId);
+    });
   }, [allPlayers, currentTeam, selectedSlot, roster, requiredEraId]);
 
   const singleMatch = useMemo(() => {
     if (query.trim().length < 3) return null;
     return getSingleAutofillMatch(query, eligiblePlayers);
   }, [query, eligiblePlayers]);
+
+  const singleMatchStint = useMemo(() => {
+    if (!singleMatch || !currentTeam) return null;
+    return singleMatch.teams.find((t) => t.teamId === currentTeam.id) || null;
+  }, [singleMatch, currentTeam]);
 
   const handleLock = (e) => {
     if (e) e.preventDefault();
@@ -101,13 +106,12 @@ export default function DraftInput({
         const slotEra = slotEras ? slotEras[slot.id] : null;
         return {
           slotId: slot.id,
-          players: allPlayers.filter(
-            (p) =>
-              !draftedNames.has(p.name) &&
-              p.teams.some((t) => t.teamId === currentTeam.id) &&
-              isPlayerEligibleForSlot(p, slot.id) &&
-              (!slotEra || p.era === slotEra)
-          ),
+          players: allPlayers.filter((p) => {
+            if (draftedNames.has(p.name)) return false;
+            if (!isPlayerEligibleForSlot(p, slot.id)) return false;
+            const stint = p.teams.find((t) => t.teamId === currentTeam.id);
+            return stintMatchesEra(stint, slotEra);
+          }),
         };
       })
       .filter((entry) => entry.players.length > 0);
@@ -242,7 +246,7 @@ export default function DraftInput({
             <span>{singleMatch.name}</span>
             <span className="text-slate-400 text-[11px]">
               · {singleMatch.positions.join('/')}
-              {singleMatch.era ? ` · ${singleMatch.era}` : ''}
+              {singleMatchStint ? ` · ${formatStintYears(singleMatchStint)}` : ''}
             </span>
           </button>
         ) : query.trim().length >= 3 ? (

@@ -1,5 +1,5 @@
 import { ROSTER_SLOTS, TEAM_BY_ID } from '../data/nbaTeams';
-import { ERA_BY_ID } from '../utils/campaigns';
+import { ERA_BY_ID, formatStintYears, stintMatchesEra } from '../utils/campaigns';
 import { isPlayerEligibleForSlot } from '../utils/seasonSim';
 
 const SLOT_HOTKEYS = {
@@ -32,19 +32,19 @@ export default function RosterBoard({
       {ROSTER_SLOTS.map((slot) => {
         const pick = roster[slot.id];
         const team = pick ? TEAM_BY_ID[pick.teamId] : null;
+        const pickStint = pick ? pick.player.teams.find((t) => t.teamId === pick.teamId) : null;
         const requiredEraId = slotEras ? slotEras[slot.id] : null;
         const eraMeta = requiredEraId ? ERA_BY_ID[requiredEraId] : null;
 
-        // Check if currentTeam actually has at least 1 eligible player for this (slot, era)
+        // Check if currentTeam has >= 1 undrafted player who played for currentTeam during requiredEraId
         let noEligibleForTurn = false;
         if (!pick && !isSpinning && !isComplete && currentTeam && requiredEraId && allPlayers.length > 0) {
-          noEligibleForTurn = !allPlayers.some(
-            (p) =>
-              !draftedNames.has(p.name) &&
-              p.era === requiredEraId &&
-              p.teams.some((t) => t.teamId === currentTeam.id) &&
-              isPlayerEligibleForSlot(p, slot.id)
-          );
+          noEligibleForTurn = !allPlayers.some((p) => {
+            if (draftedNames.has(p.name)) return false;
+            if (!isPlayerEligibleForSlot(p, slot.id)) return false;
+            const stint = p.teams.find((t) => t.teamId === currentTeam.id);
+            return stintMatchesEra(stint, requiredEraId);
+          });
         }
 
         const isSelected = !pick && selectedSlot === slot.id && !isComplete && !noEligibleForTurn;
@@ -101,7 +101,7 @@ export default function RosterBoard({
               {slot.label}
             </div>
 
-            {/* Era Lock Pill inside Slot (Rainbow Run) */}
+            {/* Year-Range Lock Pill inside Slot (Rainbow Run) */}
             {!pick && eraMeta && (
               <div className="mt-1.5 flex flex-col items-center">
                 <span
@@ -137,7 +137,7 @@ export default function RosterBoard({
                   {pick.player.name}
                 </div>
                 <div className="text-[9px] font-mono-num uppercase tracking-widest text-slate-400 mt-1">
-                  {pick.player.era ? `${pick.player.era} • ` : ''}OVR HIDDEN
+                  {pickStint ? `${formatStintYears(pickStint)} • ` : ''}OVR HIDDEN
                 </div>
               </div>
             ) : noEligibleForTurn ? (
