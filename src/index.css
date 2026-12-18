@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --font-pixel: "Silkscreen", "JetBrains Mono", monospace;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-mono);
+    background-color: #060714;
+    color: #e2e8f0;
+    overflow-x: hidden;
+  }
+}
+
+.font-pixel {
+  font-family: var(--font-pixel);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* 16-bit dark navy grid + subtle CRT scanlines */
+.retro-grid-bg {
+  background-color: #060714;
+  background-image:
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.015) 1px, transparent 1px),
+    linear-gradient(to right, rgba(66, 86, 158, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(66, 86, 158, 0.08) 1px, transparent 1px);
+  background-size: 100% 3px, 28px 28px, 28px 28px;
+}
+
+/* Team banner horizontal 16-bit stripes */
+.banner-stripes {
+  background-image: repeating-linear-gradient(
+    0deg,
+    rgba(0, 0, 0, 0.16) 0px,
+    rgba(0, 0, 0, 0.16) 2px,
+    rgba(255, 255, 255, 0.04) 2px,
+    rgba(255, 255, 255, 0.04) 4px
+  );
+}
+
+@keyframes blink-cursor {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+
+.animate-cursor {
+  animation: blink-cursor 1s steps(1) infinite;
+}
+
+@keyframes shake-error {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  40% { transform: translateX(6px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(4px); }
+}
+
+.animate-shake {
+  animation: shake-error 0.34s ease-in-out;
+}
