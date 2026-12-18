@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { AlertCircle, Check, CornerDownLeft, ShieldAlert } from 'lucide-react';
 import { ROSTER_SLOTS } from '../data/nbaTeams';
+import { ERA_BY_ID } from '../utils/campaigns';
 import { getSingleAutofillMatch, normalizeText } from '../utils/playerSearch';
 import { isPlayerEligibleForSlot } from '../utils/seasonSim';
 
@@ -19,6 +20,7 @@ export default function DraftInput({
   allPlayers,
   roster,
   selectedSlot,
+  slotEras = null,
   onSubmitPick,
   errorMsg,
   errorKey,
@@ -35,7 +37,10 @@ export default function DraftInput({
     }
   }, [selectedSlot, currentTeam, isSpinning]);
 
-  // Filter eligible players for the rolled team, selected slot, and not yet drafted
+  const requiredEraId = selectedSlot && slotEras ? slotEras[selectedSlot] : null;
+  const requiredEraMeta = requiredEraId ? ERA_BY_ID[requiredEraId] : null;
+
+  // Filter eligible players for the rolled team, selected slot, era lock (if any), and not yet drafted
   const eligiblePlayers = useMemo(() => {
     if (!currentTeam || !selectedSlot) return [];
     const draftedNames = new Set(
@@ -48,11 +53,11 @@ export default function DraftInput({
       (player) =>
         !draftedNames.has(player.name) &&
         player.teams.some((t) => t.teamId === currentTeam.id) &&
-        isPlayerEligibleForSlot(player, selectedSlot)
+        isPlayerEligibleForSlot(player, selectedSlot) &&
+        (!requiredEraId || player.era === requiredEraId)
     );
-  }, [allPlayers, currentTeam, selectedSlot, roster]);
+  }, [allPlayers, currentTeam, selectedSlot, roster, requiredEraId]);
 
-  // Single-player autofill strictly from eligible players for that team & slot after 3+ chars
   const singleMatch = useMemo(() => {
     if (query.trim().length < 3) return null;
     return getSingleAutofillMatch(query, eligiblePlayers);
@@ -66,8 +71,6 @@ export default function DraftInput({
     const normQuery = normalizeText(query);
     const exactGlobal = allPlayers.find((p) => normalizeText(p.name) === normQuery);
 
-    // If user typed the exact full name of an ineligible player, let App.jsx show the specific error;
-    // otherwise lock the single eligible autofill match if one exists.
     if (exactGlobal && (!singleMatch || exactGlobal.name !== singleMatch.name)) {
       onSubmitPick(exactGlobal.name, selectedSlot);
       return;
@@ -94,15 +97,19 @@ export default function DraftInput({
     );
     const openSlots = ROSTER_SLOTS.filter((s) => !roster[s.id]);
     const slotPools = openSlots
-      .map((slot) => ({
-        slotId: slot.id,
-        players: allPlayers.filter(
-          (p) =>
-            !draftedNames.has(p.name) &&
-            p.teams.some((t) => t.teamId === currentTeam.id) &&
-            isPlayerEligibleForSlot(p, slot.id)
-        ),
-      }))
+      .map((slot) => {
+        const slotEra = slotEras ? slotEras[slot.id] : null;
+        return {
+          slotId: slot.id,
+          players: allPlayers.filter(
+            (p) =>
+              !draftedNames.has(p.name) &&
+              p.teams.some((t) => t.teamId === currentTeam.id) &&
+              isPlayerEligibleForSlot(p, slot.id) &&
+              (!slotEra || p.era === slotEra)
+          ),
+        };
+      })
       .filter((entry) => entry.players.length > 0);
 
     if (slotPools.length === 0) return;
@@ -156,7 +163,14 @@ export default function DraftInput({
           <span className="text-slate-400 uppercase font-bold tracking-wider mr-2">
             TYPE A NAME
           </span>
-          Any {currentTeam.shortName} {SLOT_DESCRIPTIONS[selectedSlot]}, from any year.
+          Any {currentTeam.shortName}{' '}
+          {requiredEraMeta ? (
+            <span className="font-bold" style={{ color: requiredEraMeta.color }}>
+              {requiredEraMeta.label} ({requiredEraMeta.sublabel})
+            </span>
+          ) : null}{' '}
+          {SLOT_DESCRIPTIONS[selectedSlot]}
+          {!requiredEraMeta ? ', from any year.' : '.'}
         </p>
 
         {strikeRuleEnabled && (
@@ -192,7 +206,7 @@ export default function DraftInput({
           type="text"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          placeholder={`Type ${slotMeta?.label} name...`}
+          placeholder={`Type ${requiredEraMeta ? `${requiredEraMeta.label} ` : ''}${slotMeta?.label} name...`}
           autoComplete="off"
           spellCheck="false"
           className="flex-1 min-w-0 bg-transparent px-4 py-3.5 text-center font-pixel text-base sm:text-lg text-white placeholder:text-slate-600 outline-none"
@@ -208,7 +222,7 @@ export default function DraftInput({
         </button>
       </form>
 
-      {/* Single Eligible Autofill Readout (3+ chars, scoped to rolled team + selected slot) */}
+      {/* Single Eligible Autofill Readout */}
       <div className="min-h-[24px] flex items-center justify-center">
         {errorMsg ? (
           <div className="flex items-center gap-2 text-xs font-mono-num text-rose-400">
@@ -228,11 +242,14 @@ export default function DraftInput({
             <span>{singleMatch.name}</span>
             <span className="text-slate-400 text-[11px]">
               · {singleMatch.positions.join('/')}
+              {singleMatch.era ? ` · ${singleMatch.era}` : ''}
             </span>
           </button>
         ) : query.trim().length >= 3 ? (
           <span className="text-xs font-mono-num text-slate-500">
-            No eligible {currentTeam.shortName} {selectedSlot} match for &ldquo;{query.trim()}&rdquo;
+            No eligible {currentTeam.shortName}{' '}
+            {requiredEraMeta ? `${requiredEraMeta.label} ` : ''}
+            {selectedSlot} match for &ldquo;{query.trim()}&rdquo;
           </span>
         ) : query.trim().length > 0 ? (
           <span className="text-[11px] font-mono-num text-slate-500">
@@ -245,7 +262,7 @@ export default function DraftInput({
         )}
       </div>
 
-      {/* Pick One For Me Action (matches 17-0 layout) */}
+      {/* Pick One For Me Action */}
       <div className="w-full max-w-md flex justify-end pt-1">
         <button
           type="button"

@@ -7,8 +7,17 @@ import TeamSpinner from './components/TeamSpinner';
 import DraftInput from './components/DraftInput';
 import RosterBoard from './components/RosterBoard';
 import SeasonSimulation from './components/SeasonSimulation';
+import CampaignHub from './components/CampaignHub';
+import RainbowChecklist from './components/RainbowChecklist';
 import { resolvePlayerSubmission } from './utils/playerSearch';
 import { isPlayerEligibleForSlot, simulateSeason } from './utils/seasonSim';
+import {
+  ERA_BY_ID,
+  GAME_MODES,
+  generateRainbowSlotEras,
+  loadCampaignProgress,
+  saveCampaignCompletion,
+} from './utils/campaigns';
 
 const INITIAL_ROSTER = {
   PG: null,
@@ -19,14 +28,40 @@ const INITIAL_ROSTER = {
   '6TH': null,
 };
 
-function pickRandomTeam(excludeTeamId = null) {
-  const pool = excludeTeamId
-    ? NBA_TEAMS.filter((t) => t.id !== excludeTeamId)
-    : NBA_TEAMS;
-  return pool[Math.floor(Math.random() * pool.length)];
+function hasAnyPlayableSlot(teamId, rosterState, slotEras) {
+  const draftedNames = new Set(
+    Object.values(rosterState)
+      .filter(Boolean)
+      .map((pick) => pick.player.name)
+  );
+  return ROSTER_SLOTS.some((slot) => {
+    if (rosterState[slot.id]) return false;
+    const reqEra = slotEras ? slotEras[slot.id] : null;
+    return nbaPlayers.some(
+      (p) =>
+        !draftedNames.has(p.name) &&
+        (!reqEra || p.era === reqEra) &&
+        p.teams.some((t) => t.teamId === teamId) &&
+        isPlayerEligibleForSlot(p, slot.id)
+    );
+  });
+}
+
+function pickRandomTeam(excludeTeamIds = [], rosterState = INITIAL_ROSTER, slotEras = null) {
+  const excluded = new Set(excludeTeamIds);
+  const nonDupes = NBA_TEAMS.filter((t) => !excluded.has(t.id));
+  const playable = nonDupes.filter((t) => hasAnyPlayableSlot(t.id, rosterState, slotEras));
+  const candidates = playable.length > 0 ? playable : nonDupes.length > 0 ? nonDupes : NBA_TEAMS;
+  return candidates[Math.floor(Math.random() * candidates.length)];
 }
 
 export default function App() {
+  const [activeMode, setActiveMode] = useState(GAME_MODES.QUICK_PLAY);
+  const [view, setView] = useState('draft'); // 'draft' | 'rack'
+  const [targetTeam, setTargetTeam] = useState(null);
+  const [progress, setProgress] = useState(() => loadCampaignProgress());
+  const [rainbowSlotEras, setRainbowSlotEras] = useState(null);
+
   const [roster, setRoster] = useState(INITIAL_ROSTER);
   const [dealtTeams, setDealtTeams] = useState([]);
   const [round, setRound] = useState(1);
@@ -46,6 +81,8 @@ export default function App() {
 
   const isComplete = simResult !== null;
   const filledCount = Object.values(roster).filter(Boolean).length;
+  const totalBadges =
+    progress.perfect.length + progress.rainbow.length + progress.ring.length;
 
   useEffect(() => {
     spinTimerRef.current = setTimeout(() => {
@@ -58,10 +95,10 @@ export default function App() {
     };
   }, []);
 
-  // Keyboard shortcuts 1-6 to select/switch open roster slots when not typing in input
+  // Keyboard shortcuts 1-6 to select/switch open roster slots when not typing
   useEffect(() => {
     const handleGlobalKey = (e) => {
-      if (isComplete || isSpinning || helpOpen) return;
+      if (view !== 'draft' || isComplete || isSpinning || helpOpen) return;
       const tag = document.activeElement?.tagName;
       if (tag === 'INPUT' || tag === 'TEXTAREA') return;
 
@@ -77,11 +114,11 @@ export default function App() {
     };
     window.addEventListener('keydown', handleGlobalKey);
     return () => window.removeEventListener('keydown', handleGlobalKey);
-  }, [isComplete, isSpinning, helpOpen, roster]);
+  }, [view, isComplete, isSpinning, helpOpen, roster]);
 
-  const triggerSpin = useCallback((excludeId = null) => {
+  const triggerSpin = useCallback((excludeIds = [], nextRoster = INITIAL_ROSTER, nextSlotEras = null) => {
     if (spinTimerRef.current) clearTimeout(spinTimerRef.current);
-    const nextTeam = pickRandomTeam(excludeId);
+    const nextTeam = pickRandomTeam(excludeIds, nextRoster, nextSlotEras);
     setCurrentTeam(nextTeam);
     setIsSpinning(true);
     setSelectedSlot(null);
@@ -94,17 +131,53 @@ export default function App() {
     }, 1050);
   }, []);
 
-  const handleRestart = () => {
-    if (spinTimerRef.current) clearTimeout(spinTimerRef.current);
-    if (advanceTimerRef.current) clearTimeout(advanceTimerRef.current);
-    setRoster(INITIAL_ROSTER);
-    setDealtTeams([]);
-    setRound(1);
-    setSelectedSlot(null);
-    setErrorMsg('');
-    setStrikes(0);
-    setSimResult(null);
-    triggerSpin();
+  const startDraftRun = useCallback(
+    (mode, lockedRound1Team = null) => {
+      if (spinTimerRef.current) clearTimeout(spinTimerRef.current);
+      if (advanceTimerRef.current) clearTimeout(advanceTimerRef.current);
+
+      setActiveMode(mode);
+      setTargetTeam(lockedRound1Team);
+      setRainbowSlotEras(
+        mode === GAME_MODES.RAINBOW_RUN ? generateRainbowSlotEras() : null
+      );
+      setView('draft');
+      setRoster(INITIAL_ROSTER);
+      setDealtTeams([]);
+      setRound(1);
+      setSelectedSlot(null);
+      setErrorMsg('');
+      setStrikes(0);
+      setSimResult(null);
+      setSpinNonce((n) => n + 1);
+
+      if (lockedRound1Team) {
+        setCurrentTeam(lockedRound1Team);
+        setIsSpinning(false);
+      } else {
+        triggerSpin([]);
+      }
+    },
+    [triggerSpin]
+  );
+
+  const handleSelectMode = (modeId) => {
+    if (modeId === GAME_MODES.QUICK_PLAY) {
+      startDraftRun(GAME_MODES.QUICK_PLAY, null);
+    } else {
+      setActiveMode(modeId);
+      setView('rack');
+    }
+  };
+
+  const handleRestartDraft = () => {
+    if (activeMode === GAME_MODES.QUICK_PLAY) {
+      startDraftRun(GAME_MODES.QUICK_PLAY, null);
+    } else if (targetTeam) {
+      startDraftRun(activeMode, targetTeam);
+    } else {
+      setView('rack');
+    }
   };
 
   const handleSelectSlot = (slotId) => {
@@ -119,10 +192,15 @@ export default function App() {
     if (strikeRuleEnabled) {
       const nextStrikes = strikes + 1;
       if (nextStrikes >= 3) {
+        if (round === 1 && targetTeam && activeMode !== GAME_MODES.QUICK_PLAY) {
+          setErrorMsg(`${message} (3/3 strikes — Round 1 stays locked on ${targetTeam.id}!)`);
+          setStrikes(0);
+          return;
+        }
         setErrorMsg(`${message} (3/3 strikes — re-spinning team!)`);
         setStrikes(0);
         advanceTimerRef.current = setTimeout(() => {
-          triggerSpin(currentTeam?.id);
+          triggerSpin([...dealtTeams, currentTeam?.id].filter(Boolean), roster, rainbowSlotEras);
         }, 900);
         return;
       }
@@ -168,10 +246,18 @@ export default function App() {
       return;
     }
 
-    // Check 1-2 positional eligibility (or 6TH flex slot)
     if (!isPlayerEligibleForSlot(matchedPlayer, targetSlotId)) {
       handleInvalidAttempt(
         `${matchedPlayer.name} (${matchedPlayer.positions.join('/')}) isn't eligible for ${targetSlotId}. Switch slots above or pick another player.`
+      );
+      return;
+    }
+
+    const requiredEraId = rainbowSlotEras ? rainbowSlotEras[targetSlotId] : null;
+    if (requiredEraId && matchedPlayer.era !== requiredEraId) {
+      const eraMeta = ERA_BY_ID[requiredEraId];
+      handleInvalidAttempt(
+        `${matchedPlayer.name} (${matchedPlayer.era}) doesn't match ${eraMeta.label} (${eraMeta.sublabel}) locked to ${targetSlotId}!`
       );
       return;
     }
@@ -195,32 +281,68 @@ export default function App() {
     const openRemaining = ROSTER_SLOTS.some((s) => !updatedRoster[s.id]);
     if (openRemaining) {
       setRound((r) => r + 1);
-      triggerSpin();
+      triggerSpin(updatedDealtTeams, updatedRoster, rainbowSlotEras);
     } else {
-      setSimResult(simulateSeason(updatedRoster, updatedDealtTeams, nbaPlayers));
+      const result = simulateSeason(updatedRoster, updatedDealtTeams, nbaPlayers, {
+        mode: activeMode,
+        targetTeamId: targetTeam?.id || null,
+        slotEras: rainbowSlotEras,
+      });
+      setSimResult(result);
+
+      if (result.campaignUnlocked && targetTeam) {
+        const nextProgress = saveCampaignCompletion(activeMode, targetTeam.id);
+        setProgress(nextProgress);
+      }
     }
   };
 
   return (
     <div className="min-h-screen flex flex-col retro-grid-bg">
       <Header
+        activeMode={activeMode}
+        onSelectMode={handleSelectMode}
+        onOpenRack={() => {
+          if (activeMode === GAME_MODES.QUICK_PLAY) {
+            setActiveMode(GAME_MODES.PERFECT_RUN);
+          }
+          setView('rack');
+        }}
+        isInRack={view === 'rack'}
         round={round}
         isComplete={isComplete}
+        targetTeam={targetTeam}
         strikeRuleEnabled={strikeRuleEnabled}
         onToggleStrikeRule={() => setStrikeRuleEnabled((v) => !v)}
         onOpenHelp={() => setHelpOpen(true)}
-        onRestart={handleRestart}
+        onRestartDraft={handleRestartDraft}
+        totalBadges={totalBadges}
       />
 
-      <main className="flex-1 max-w-4xl w-full mx-auto px-4 py-6 sm:py-8 space-y-5">
-        {!isComplete ? (
+      <main className="flex-1 max-w-5xl w-full mx-auto px-4 py-6 sm:py-8 space-y-5">
+        {view === 'rack' ? (
+          <CampaignHub
+            selectedCampaignMode={activeMode}
+            onSelectCampaignMode={(mode) => setActiveMode(mode)}
+            progress={progress}
+            onLaunchTeam={(team, mode) => startDraftRun(mode, team)}
+            onLaunchQuickPlay={() => startDraftRun(GAME_MODES.QUICK_PLAY, null)}
+          />
+        ) : !isComplete ? (
           <>
             <TeamSpinner
               currentTeam={currentTeam}
               isSpinning={isSpinning}
               round={round}
               filledCount={filledCount}
+              activeMode={activeMode}
+              isRound1Locked={round === 1 && activeMode !== GAME_MODES.QUICK_PLAY && !!targetTeam}
+              rainbowProgressCount={progress.rainbow.length}
             />
+
+            {activeMode === GAME_MODES.RAINBOW_RUN && (
+              <RainbowChecklist roster={roster} />
+            )}
 
             <RosterBoard
               roster={roster}
@@ -228,6 +350,9 @@ export default function App() {
               onSelectSlot={handleSelectSlot}
               isSpinning={isSpinning}
               isComplete={isComplete}
+              slotEras={rainbowSlotEras}
+              currentTeam={currentTeam}
+              allPlayers={nbaPlayers}
             />
 
             <DraftInput
@@ -237,6 +362,7 @@ export default function App() {
               allPlayers={nbaPlayers}
               roster={roster}
               selectedSlot={selectedSlot}
+              slotEras={rainbowSlotEras}
               onSubmitPick={handleSubmitPick}
               errorMsg={errorMsg}
               errorKey={errorKey}
@@ -248,7 +374,8 @@ export default function App() {
           <SeasonSimulation
             key={spinNonce}
             simResult={simResult}
-            onPlayAgain={handleRestart}
+            onRestartDraft={handleRestartDraft}
+            onOpenRack={() => setView('rack')}
           />
         )}
       </main>

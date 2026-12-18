@@ -1,3 +1,12 @@
+export const NBA_DIVISIONS = [
+  { id: 'Atlantic', name: 'Atlantic', conference: 'East' },
+  { id: 'Central', name: 'Central', conference: 'East' },
+  { id: 'Southeast', name: 'Southeast', conference: 'East' },
+  { id: 'Northwest', name: 'Northwest', conference: 'West' },
+  { id: 'Pacific', name: 'Pacific', conference: 'West' },
+  { id: 'Southwest', name: 'Southwest', conference: 'West' },
+];
+
 export const NBA_TEAMS = [
   {
     id: 'ATL',
@@ -7,6 +16,8 @@ export const NBA_TEAMS = [
     primary: '#E03A3E',
     secondary: '#C1D32F',
     conference: 'East',
+    division: 'Southeast',
+    difficulty: 6,
     lineages: ['Tri-Cities Blackhawks', 'Milwaukee Hawks', 'St. Louis Hawks'],
   },
   {
@@ -17,6 +28,8 @@ export const NBA_TEAMS = [
     primary: '#007A33',
     secondary: '#BA9653',
     conference: 'East',
+    division: 'Atlantic',
+    difficulty: 2,
     lineages: [],
   },
   {
@@ -27,6 +40,8 @@ export const NBA_TEAMS = [
     primary: '#777D84',
     secondary: '#FFFFFF',
     conference: 'East',
+    division: 'Atlantic',
+    difficulty: 5,
     lineages: ['New Jersey Nets', 'New York Nets', 'New Jersey Americans'],
   },
   {
@@ -37,6 +52,8 @@ export const NBA_TEAMS = [
     primary: '#00788C',
     secondary: '#1D1160',
     conference: 'East',
+    division: 'Southeast',
+    difficulty: 9,
     lineages: ['Charlotte Bobcats'],
   },
   {
@@ -47,6 +64,8 @@ export const NBA_TEAMS = [
     primary: '#CE1141',
     secondary: '#111111',
     conference: 'East',
+    division: 'Central',
+    difficulty: 3,
     lineages: [],
   },
   {
@@ -57,6 +76,8 @@ export const NBA_TEAMS = [
     primary: '#860038',
     secondary: '#FDBB30',
     conference: 'East',
+    division: 'Central',
+    difficulty: 4,
     lineages: [],
   },
   {
@@ -67,6 +88,8 @@ export const NBA_TEAMS = [
     primary: '#00538C',
     secondary: '#B8C4CA',
     conference: 'West',
+    division: 'Southwest',
+    difficulty: 4,
     lineages: [],
   },
   {
@@ -77,6 +100,8 @@ export const NBA_TEAMS = [
     primary: '#0E2240',
     secondary: '#FEC524',
     conference: 'West',
+    division: 'Northwest',
+    difficulty: 4,
     lineages: ['Denver Rockets'],
   },
   {
@@ -87,6 +112,8 @@ export const NBA_TEAMS = [
     primary: '#C8102E',
     secondary: '#1D42BA',
     conference: 'East',
+    division: 'Central',
+    difficulty: 5,
     lineages: ['Fort Wayne Pistons'],
   },
   {
@@ -97,6 +124,8 @@ export const NBA_TEAMS = [
     primary: '#1D428A',
     secondary: '#FFC72C',
     conference: 'West',
+    division: 'Pacific',
+    difficulty: 2,
     lineages: ['Philadelphia Warriors', 'San Francisco Warriors'],
   },
   {
@@ -107,6 +136,8 @@ export const NBA_TEAMS = [
     primary: '#CE1141',
     secondary: '#C4CED4',
     conference: 'West',
+    division: 'Southwest',
+    difficulty: 3,
     lineages: ['San Diego Rockets'],
   },
   {
@@ -117,6 +148,8 @@ export const NBA_TEAMS = [
     primary: '#002D62',
     secondary: '#FDBB30',
     conference: 'East',
+    division: 'Central',
+    difficulty: 7,
     lineages: [],
   },
   {
@@ -127,6 +160,8 @@ export const NBA_TEAMS = [
     primary: '#C8102E',
     secondary: '#1D428A',
     conference: 'West',
+    division: 'Pacific',
+    difficulty: 6,
     lineages: ['Buffalo Braves', 'San Diego Clippers'],
   },
   {
@@ -137,6 +172,8 @@ export const NBA_TEAMS = [
     primary: '#552583',
     secondary: '#FDB927',
     conference: 'West',
+    division: 'Pacific',
+    difficulty: 1,
     lineages: ['Minneapolis Lakers'],
   },
   {
@@ -147,6 +184,8 @@ export const NBA_TEAMS = [
     primary: '#5D76A9',
     secondary: '#12173F',
     conference: 'West',
+    division: 'Southwest',
+    difficulty: 8,
     lineages: ['Vancouver Grizzlies'],
   },
   {
@@ -157,6 +196,8 @@ export const NBA_TEAMS = [
     primary: '#98002E',
     secondary: '#F9A01B',
     conference: 'East',
+    division: 'Southeast',
+    difficulty: 3,
     lineages: [],
   },
   {
@@ -167,6 +208,8 @@ export const NBA_TEAMS = [
     primary: '#00471B',
     secondary: '#EEE1C6',
     conference: 'East',
+    division: 'Central',
+    difficulty: 3,
     lineages: [],
   },
   {
@@ -177,6 +220,8 @@ export const NBA_TEAMS = [
     primary: '#0C2340',
     secondary: '#78BE20',
     conference: 'West',
+    division: 'Northwest',
+    difficulty: 7,
     lineages: [],
   },
   {
@@ -187,6 +232,8 @@ export const NBA_TEAMS = [
     primary: '#0C2340',
     secondary: '#C8102E',
     conference: 'West',
+    division: 'Southwest',
+    difficulty: 8,
     lineages: ['New Orleans Hornets', 'NO/OKC Hornets'],
   },
   {
@@ -197,6 +244,8 @@ export const NBA_TEAMS = [
     primary: '#006BB6',
     secondary: '#F58426',
     conference: 'East',
+    division: 'Atlantic',
+    difficulty: 5,
     lineages: [],
   },
   {
@@ -207,6 +256,8 @@ export const NBA_TEAMS = [
     primary: '#007AC1',
     secondary: '#EF3B24',
     conference: 'West',
+    division: 'Northwest',
+    difficulty: 3,
     lineages: ['Seattle SuperSonics'],
   },
   {
@@ -217,6 +268,8 @@ export const NBA_TEAMS = [
     primary: '#0077C0',
     secondary: '#C4CED4',
     conference: 'East',
+    division: 'Southeast',
+    difficulty: 6,
     lineages: [],
   },
   {
@@ -227,6 +280,8 @@ export const NBA_TEAMS = [
     primary: '#006BB6',
     secondary: '#ED174C',
     conference: 'East',
+    division: 'Atlantic',
+    difficulty: 3,
     lineages: ['Syracuse Nationals'],
   },
   {
@@ -237,6 +292,8 @@ export const NBA_TEAMS = [
     primary: '#E56020',
     secondary: '#1D1160',
     conference: 'West',
+    division: 'Pacific',
+    difficulty: 5,
     lineages: [],
   },
   {
@@ -247,6 +304,8 @@ export const NBA_TEAMS = [
     primary: '#E03A3E',
     secondary: '#C4CED4',
     conference: 'West',
+    division: 'Northwest',
+    difficulty: 6,
     lineages: [],
   },
   {
@@ -257,6 +316,8 @@ export const NBA_TEAMS = [
     primary: '#5A2D81',
     secondary: '#63727A',
     conference: 'West',
+    division: 'Pacific',
+    difficulty: 6,
     lineages: ['Rochester Royals', 'Cincinnati Royals', 'Kansas City Kings'],
   },
   {
@@ -267,6 +328,8 @@ export const NBA_TEAMS = [
     primary: '#8A8D8F',
     secondary: '#C4CED4',
     conference: 'West',
+    division: 'Southwest',
+    difficulty: 2,
     lineages: ['Dallas Chaparrals'],
   },
   {
@@ -277,6 +340,8 @@ export const NBA_TEAMS = [
     primary: '#CE1141',
     secondary: '#A1A1A4',
     conference: 'East',
+    division: 'Atlantic',
+    difficulty: 6,
     lineages: [],
   },
   {
@@ -287,6 +352,8 @@ export const NBA_TEAMS = [
     primary: '#002B5C',
     secondary: '#F9A01B',
     conference: 'West',
+    division: 'Northwest',
+    difficulty: 5,
     lineages: ['New Orleans Jazz'],
   },
   {
@@ -297,6 +364,8 @@ export const NBA_TEAMS = [
     primary: '#002B5C',
     secondary: '#E31837',
     conference: 'East',
+    division: 'Southeast',
+    difficulty: 7,
     lineages: ['Chicago Packers/Zephyrs', 'Baltimore Bullets', 'Washington Bullets'],
   },
 ];

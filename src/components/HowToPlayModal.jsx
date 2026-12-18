@@ -30,37 +30,25 @@ export default function HowToPlayModal({
           </button>
         </div>
 
-        <div className="p-5 space-y-3.5 text-xs font-mono-num text-slate-300 leading-relaxed max-h-[75vh] overflow-y-auto">
+        <div className="p-5 space-y-3 text-xs font-mono-num text-slate-300 leading-relaxed max-h-[75vh] overflow-y-auto">
           <p>
-            Draft an all-time 6-man NBA squad across 6 random franchise spins and chase the mythical{' '}
-            <span className="text-[#facc15] font-bold">82-0</span> regular season.
+            Draft an all-time 6-man NBA squad across 6 franchise turns (PG, SG, SF, PF, C, 6TH) and chase <span className="text-[#facc15] font-bold">82-0</span> or an NBA Championship.
           </p>
 
           <div className="p-3 border border-[#1d2b53] bg-[#0b1024] space-y-1">
-            <div className="font-pixel text-[11px] text-[#facc15]">1. SPIN &amp; CHOOSE YOUR SLOT</div>
-            <p className="text-slate-400">
-              Each round reveals 1 of the 30 NBA franchises (historical lineages like Seattle SuperSonics → OKC, New Jersey Nets → BKN, and Vancouver Grizzlies → MEM count!). Click any open slot (<strong className="text-white">PG, SG, SF, PF, C, 6TH</strong>) — you can switch open slots freely before locking.
-            </p>
+            <div className="font-pixel text-[11px] text-[#facc15]">4 GAME MODES</div>
+            <ul className="text-slate-400 space-y-1">
+              <li><strong className="text-sky-300">Quick Play:</strong> 6 random spins. No duplicates.</li>
+              <li><strong className="text-emerald-300">Perfect Run:</strong> Pick a team (Round 1 locked) and go 82-0.</li>
+              <li><strong className="text-pink-300">Rainbow Run:</strong> Go 82-0 with all 4 Eras (Classic, 90s, 2000s–10s, Modern) &amp; 4+ NBA Divisions.</li>
+              <li><strong className="text-[#facc15]">Ring Run:</strong> Qualify for the playoffs &amp; win 4 tough Best-of-7 series to claim the Ring.</li>
+            </ul>
           </div>
 
           <div className="p-3 border border-[#1d2b53] bg-[#0b1024] space-y-1">
-            <div className="font-pixel text-[11px] text-[#facc15]">2. DUAL-POSITION ELIGIBILITY</div>
+            <div className="font-pixel text-[11px] text-[#facc15]">DRAFTING &amp; LINEAGES</div>
             <p className="text-slate-400">
-              Players carry 1–2 positions with their primary listed first (e.g., Michael Jordan is <strong className="text-white">SG/SF</strong>, LeBron James is <strong className="text-white">PF/SF</strong>) and can go into either slot—or <strong className="text-white">6TH</strong> (any position).
-            </p>
-          </div>
-
-          <div className="p-3 border border-[#1d2b53] bg-[#0b1024] space-y-1">
-            <div className="font-pixel text-[11px] text-[#facc15]">3. 3-LETTER SINGLE AUTOFILL</div>
-            <p className="text-slate-400">
-              Type a player&apos;s name from memory. After 3+ characters, a single eligible match for that rolled team and selected slot autofills below. Hit <strong className="text-white">Lock ↵</strong> to submit.
-            </p>
-          </div>
-
-          <div className="p-3 border border-[#1d2b53] bg-[#0b1024] space-y-1">
-            <div className="font-pixel text-[11px] text-[#facc15]">4. BLIND OVR &amp; OPTIMAL REVEAL</div>
-            <p className="text-slate-400">
-              Franchise-specific overalls stay hidden until all 6 picks are locked. At the end, simulate the 82-game season and compare your squad against the <strong className="text-white">optimal roster</strong> your dealt teams could have made!
+              Historical lineages count (OKC/SEA, BKN/NJN, MEM/VAN, LAL/MIN, etc.). Players carry 1–2 positions (primary first) and can go into either slot or <strong className="text-white">6TH</strong>. Overalls stay hidden until all 6 picks lock, then compare against the <strong className="text-white">Optimal Roster</strong>!
             </p>
           </div>
 
@@ -91,7 +79,7 @@ export default function HowToPlayModal({
             onClick={onClose}
             className="px-4 py-2 bg-[#facc15] hover:bg-yellow-300 text-[#060714] font-pixel text-xs font-bold cursor-pointer"
           >
-            START DRAFTING
+            LET&apos;S DRAFT
           </button>
         </div>
       </div>

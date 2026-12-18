@@ -1,4 +1,6 @@
 import { ROSTER_SLOTS, TEAM_BY_ID } from '../data/nbaTeams';
+import { ERA_BY_ID } from '../utils/campaigns';
+import { isPlayerEligibleForSlot } from '../utils/seasonSim';
 
 const SLOT_HOTKEYS = {
   PG: '1',
@@ -15,20 +17,44 @@ export default function RosterBoard({
   onSelectSlot,
   isSpinning,
   isComplete,
+  slotEras = null,
+  currentTeam = null,
+  allPlayers = [],
 }) {
+  const draftedNames = new Set(
+    Object.values(roster)
+      .filter(Boolean)
+      .map((pick) => pick.player.name)
+  );
+
   return (
     <div className="grid grid-cols-2 sm:grid-cols-3 gap-2.5 sm:gap-3">
       {ROSTER_SLOTS.map((slot) => {
         const pick = roster[slot.id];
         const team = pick ? TEAM_BY_ID[pick.teamId] : null;
-        const isSelected = !pick && selectedSlot === slot.id && !isComplete;
+        const requiredEraId = slotEras ? slotEras[slot.id] : null;
+        const eraMeta = requiredEraId ? ERA_BY_ID[requiredEraId] : null;
+
+        // Check if currentTeam actually has at least 1 eligible player for this (slot, era)
+        let noEligibleForTurn = false;
+        if (!pick && !isSpinning && !isComplete && currentTeam && requiredEraId && allPlayers.length > 0) {
+          noEligibleForTurn = !allPlayers.some(
+            (p) =>
+              !draftedNames.has(p.name) &&
+              p.era === requiredEraId &&
+              p.teams.some((t) => t.teamId === currentTeam.id) &&
+              isPlayerEligibleForSlot(p, slot.id)
+          );
+        }
+
+        const isSelected = !pick && selectedSlot === slot.id && !isComplete && !noEligibleForTurn;
 
         return (
           <button
             key={slot.id}
             type="button"
-            disabled={!!pick || isComplete || isSpinning}
-            onClick={() => !pick && !isComplete && !isSpinning && onSelectSlot(slot.id)}
+            disabled={!!pick || isComplete || isSpinning || noEligibleForTurn}
+            onClick={() => !pick && !isComplete && !isSpinning && !noEligibleForTurn && onSelectSlot(slot.id)}
             style={
               pick && team
                 ? {
@@ -37,12 +63,14 @@ export default function RosterBoard({
                   }
                 : undefined
             }
-            className={`relative min-h-[108px] px-3 py-3 border-2 transition-all flex flex-col items-center justify-center text-center ${
+            className={`relative min-h-[118px] px-3 py-3 border-2 transition-all flex flex-col items-center justify-center text-center ${
               pick
                 ? 'cursor-default'
-                : isSelected
-                  ? 'bg-[#0b1128] border-[#facc15] shadow-[0_0_20px_-6px_rgba(250,204,21,0.55)] cursor-pointer'
-                  : 'bg-[#080c1d]/95 border-[#1a264d] hover:border-[#395099] cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed'
+                : noEligibleForTurn
+                  ? 'bg-[#070a17]/70 border-[#141c38] opacity-55 cursor-not-allowed'
+                  : isSelected
+                    ? 'bg-[#0b1128] border-[#facc15] shadow-[0_0_20px_-6px_rgba(250,204,21,0.55)] cursor-pointer'
+                    : 'bg-[#080c1d]/95 border-[#1a264d] hover:border-[#395099] cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed'
             }`}
           >
             {/* Top-right Hotkey Keycap */}
@@ -63,15 +91,35 @@ export default function RosterBoard({
               className={`font-pixel text-xs tracking-wider uppercase ${
                 pick
                   ? 'text-white/80'
-                  : isSelected
-                    ? 'text-white'
-                    : 'text-[#facc15]'
+                  : noEligibleForTurn
+                    ? 'text-slate-500'
+                    : isSelected
+                      ? 'text-white'
+                      : 'text-[#facc15]'
               }`}
             >
               {slot.label}
             </div>
 
-            {/* Slot Body: NO player OVR shown during draft! */}
+            {/* Era Lock Pill inside Slot (Rainbow Run) */}
+            {!pick && eraMeta && (
+              <div className="mt-1.5 flex flex-col items-center">
+                <span
+                  className="px-2 py-0.5 text-[9px] font-pixel uppercase text-[#060714] font-bold"
+                  style={{ backgroundColor: eraMeta.color }}
+                >
+                  {eraMeta.label}
+                </span>
+                <span
+                  className="text-[10px] font-mono-num mt-0.5"
+                  style={{ color: noEligibleForTurn ? '#64748b' : eraMeta.color }}
+                >
+                  {eraMeta.sublabel}
+                </span>
+              </div>
+            )}
+
+            {/* Slot Body */}
             {pick ? (
               <div className="mt-2 w-full">
                 <div className="inline-flex items-center justify-center gap-1.5 mb-1">
@@ -89,22 +137,26 @@ export default function RosterBoard({
                   {pick.player.name}
                 </div>
                 <div className="text-[9px] font-mono-num uppercase tracking-widest text-slate-400 mt-1">
-                  OVR HIDDEN
+                  {pick.player.era ? `${pick.player.era} • ` : ''}OVR HIDDEN
                 </div>
               </div>
+            ) : noEligibleForTurn ? (
+              <div className="mt-1.5 text-[10px] font-mono-num text-slate-500">
+                locked • no {eraMeta?.label} {slot.label}
+              </div>
             ) : isSelected ? (
-              <div className="mt-3 text-xs font-mono-num text-amber-300 flex items-center">
+              <div className="mt-2 text-xs font-mono-num text-amber-300 flex items-center">
                 <span>naming</span>
                 <span className="animate-cursor font-bold">_</span>
               </div>
             ) : (
-              <div className="mt-2 flex flex-col items-center gap-1">
-                {slot.acceptsAny && (
+              <div className="mt-1.5 flex flex-col items-center gap-1">
+                {slot.acceptsAny && !eraMeta && (
                   <span className="text-[9px] font-pixel uppercase px-1.5 py-0.5 bg-sky-400/20 text-sky-300 border border-sky-400/40">
                     ANY POS
                   </span>
                 )}
-                <span className="text-xs font-mono-num text-slate-400 mt-0.5">
+                <span className="text-xs font-mono-num text-slate-400">
                   + pick
                 </span>
               </div>

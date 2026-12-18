@@ -1,4 +1,10 @@
 import { NBA_TEAMS, ROSTER_SLOTS, TEAM_BY_ID } from '../data/nbaTeams.js';
+import {
+  GAME_MODES,
+  MODE_META,
+  checkRainbowConstraint,
+  simulatePlayoffs,
+} from './campaigns.js';
 
 const POS_ORDER = ['PG', 'SG', 'SF', 'PF', 'C'];
 
@@ -77,7 +83,7 @@ function generatePermutations(arr) {
  * Computes the globally optimal 6-slot roster across all 6! = 720 permutations
  * of the 6 dealt franchises, guaranteeing no duplicate player across slots.
  */
-export function computeOptimalDraft(dealtTeams, allPlayers, roster) {
+export function computeOptimalDraft(dealtTeams, allPlayers, roster, slotEras = null) {
   const slotIds = ROSTER_SLOTS.map((s) => s.id);
 
   // Precompute top 6 eligible players per (teamId, slotId)
@@ -85,9 +91,11 @@ export function computeOptimalDraft(dealtTeams, allPlayers, roster) {
   for (const teamId of new Set(dealtTeams)) {
     candidates[teamId] = {};
     for (const slotId of slotIds) {
+      const requiredEra = slotEras ? slotEras[slotId] : null;
       const list = [];
       for (const player of allPlayers) {
         if (!isPlayerEligibleForSlot(player, slotId)) continue;
+        if (requiredEra && player.era !== requiredEra) continue;
         const stint = player.teams.find((t) => t.teamId === teamId);
         if (stint) {
           list.push({ player, teamId, rating: stint.rating });
@@ -320,7 +328,13 @@ function buildSchedule() {
   return schedule;
 }
 
-export function simulateSeason(roster, dealtTeams = null, allPlayers = null) {
+export function simulateSeason(
+  roster,
+  dealtTeams = null,
+  allPlayers = null,
+  options = {}
+) {
+  const { mode = GAME_MODES.QUICK_PLAY, targetTeamId = null, slotEras = null } = options;
   const analysis = analyzeRoster(roster);
   const { teamOvr, mvp } = analysis;
   const schedule = buildSchedule();
@@ -472,10 +486,27 @@ export function simulateSeason(roster, dealtTeams = null, allPlayers = null) {
   }
 
   const optimal =
-    dealtTeams && allPlayers ? computeOptimalDraft(dealtTeams, allPlayers, roster) : null;
+    dealtTeams && allPlayers ? computeOptimalDraft(dealtTeams, allPlayers, roster, slotEras) : null;
+
+  const rainbowStatus = checkRainbowConstraint(roster, TEAM_BY_ID);
+  const playoffs =
+    mode === GAME_MODES.RING_RUN
+      ? simulatePlayoffs(teamOvr, wins, dealtTeams || [])
+      : null;
+
+  let campaignUnlocked = false;
+  if (mode === GAME_MODES.PERFECT_RUN) {
+    campaignUnlocked = wins === 82;
+  } else if (mode === GAME_MODES.RAINBOW_RUN) {
+    campaignUnlocked = wins === 82 && rainbowStatus.passed;
+  } else if (mode === GAME_MODES.RING_RUN) {
+    campaignUnlocked = Boolean(playoffs?.champion);
+  }
 
   return {
     ...analysis,
+    mode,
+    targetTeamId,
     wins,
     losses,
     homeRecord: `${homeWins}-${homeLosses}`,
@@ -487,10 +518,19 @@ export function simulateSeason(roster, dealtTeams = null, allPlayers = null) {
     verdictBadge,
     isPerfect: wins === 82,
     optimal,
+    rainbowStatus,
+    playoffs,
+    campaignUnlocked,
   };
 }
 
 export function buildSpoilerFreeShareText(simResult) {
+  const modeMeta = MODE_META[simResult.mode || GAME_MODES.QUICK_PLAY];
+  const targetTeam = simResult.targetTeamId ? TEAM_BY_ID[simResult.targetTeamId] : null;
+  const headerTitle = targetTeam
+    ? `NBA 82-0 — ${modeMeta.label} (${targetTeam.name})`
+    : `NBA 82-0 — ${modeMeta.label}`;
+
   const slotEmojis = ROSTER_SLOTS.map((slot) => {
     const pick = simResult.slotAnalyses[slot.id];
     const team = TEAM_BY_ID[pick.teamId];
@@ -508,10 +548,36 @@ export function buildSpoilerFreeShareText(simResult) {
     ? ` | ${simResult.optimal.percentOfOptimal}% Optimal`
     : '';
 
+  const extraLines = [];
+  if (simResult.mode === GAME_MODES.RING_RUN && simResult.playoffs) {
+    const p = simResult.playoffs;
+    if (p.champion) {
+      const finals = p.rounds[p.rounds.length - 1];
+      extraLines.push(`💍 Playoff Result: NBA Champions (${finals.teamWins}-${finals.oppWins} Finals)`);
+    } else if (!p.qualified) {
+      extraLines.push(`Playoff Result: Missed Playoffs`);
+    } else {
+      const last = p.rounds[p.rounds.length - 1];
+      extraLines.push(`Playoff Result: Eliminated in ${p.eliminatedRound} (${last.teamWins}-${last.oppWins})`);
+    }
+  } else if (simResult.mode === GAME_MODES.RAINBOW_RUN && simResult.rainbowStatus) {
+    extraLines.push(
+      `🌈 Rainbow: ${simResult.rainbowStatus.erasCovered.length}/4 Eras • ${simResult.rainbowStatus.divisionCount}/4 Divisions`
+    );
+  }
+
+  if (simResult.mode !== GAME_MODES.QUICK_PLAY) {
+    extraLines.push(
+      simResult.campaignUnlocked
+        ? `🏆 Badge Unlocked in The Rack!`
+        : `Badge Locked — Try Again!`
+    );
+  }
+
   const lines = [
-    `🏀 82-0 NBA All-Time Draft`,
+    `🏀 ${headerTitle}`,
     `Record: ${simResult.wins}-${simResult.losses} ${simResult.verdictBadge} (${simResult.teamOvr} OVR${optLine})`,
-    `Streak: ${simResult.bestStreak}W | Verdict: ${simResult.verdict}`,
+    ...extraLines,
     '',
     ...slotEmojis,
     '',

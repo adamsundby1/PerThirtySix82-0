@@ -22,7 +22,8 @@
         "teamId": "MIA",
         "rating": 76
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Aaron Brooks",
@@ -58,7 +59,8 @@
         "teamId": "MIN",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Aaron Gordon",
@@ -75,7 +77,8 @@
         "teamId": "DEN",
         "rating": 87
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Aaron McKie",
@@ -100,7 +103,8 @@
         "teamId": "LAL",
         "rating": 74
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Aaron Nesmith",
@@ -117,7 +121,8 @@
         "teamId": "IND",
         "rating": 82
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Aaron Wiggins",
@@ -130,7 +135,8 @@
         "teamId": "OKC",
         "rating": 81
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Aaron Williams",
@@ -179,7 +185,8 @@
         "teamId": "LAC",
         "rating": 75
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Adonal Foyle",
@@ -199,7 +206,8 @@
         "teamId": "MEM",
         "rating": 73
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Adrian Dantley",
@@ -231,7 +239,8 @@
         "teamId": "DAL",
         "rating": 77
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Adrian Smith",
@@ -247,7 +256,8 @@
         "teamId": "GSW",
         "rating": 77
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Al Attles",
@@ -259,7 +269,8 @@
         "teamId": "GSW",
         "rating": 82
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Al Harrington",
@@ -296,7 +307,8 @@
         "teamId": "WAS",
         "rating": 76
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Al Horford",
@@ -321,7 +333,8 @@
         "teamId": "OKC",
         "rating": 80
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Al Jefferson",
@@ -350,7 +363,8 @@
         "teamId": "IND",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Al Thornton",
@@ -371,7 +385,8 @@
         "teamId": "GSW",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Al-Farouq Aminu",
@@ -404,7 +419,8 @@
         "teamId": "CHI",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Alan Henderson",
@@ -429,7 +445,8 @@
         "teamId": "PHI",
         "rating": 74
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Albert King",
@@ -454,7 +471,8 @@
         "teamId": "WAS",
         "rating": 77
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Alec Burks",
@@ -495,7 +513,8 @@
         "teamId": "MIA",
         "rating": 78
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Alex Caruso",
@@ -516,7 +535,8 @@
         "teamId": "OKC",
         "rating": 84
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Alex English",
@@ -540,7 +560,8 @@
         "teamId": "DAL",
         "rating": 75
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Alex Sarr",
@@ -553,7 +574,8 @@
         "teamId": "WAS",
         "rating": 81
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Allan Houston",
@@ -569,7 +591,8 @@
         "teamId": "NYK",
         "rating": 90
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Allen Crabbe",
@@ -594,7 +617,8 @@
         "teamId": "MIN",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Allen Iverson",
@@ -619,7 +643,8 @@
         "teamId": "MEM",
         "rating": 71
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Alonzo Gee",
@@ -652,7 +677,8 @@
         "teamId": "NOP",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Alonzo Mourning",
@@ -672,7 +698,8 @@
         "teamId": "BKN",
         "rating": 76
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Alperen Sengun",
@@ -684,7 +711,8 @@
         "teamId": "HOU",
         "rating": 89
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Alvan Adams",
@@ -697,7 +725,8 @@
         "teamId": "PHX",
         "rating": 89
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Alvin Robertson",
@@ -722,7 +751,8 @@
         "teamId": "TOR",
         "rating": 78
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Alvin Williams",
@@ -743,7 +773,8 @@
         "teamId": "LAC",
         "rating": 72
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Amare Stoudemire",
@@ -768,7 +799,8 @@
         "teamId": "MIA",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Amen Thompson",
@@ -781,7 +813,8 @@
         "teamId": "HOU",
         "rating": 85
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Amir Coffey",
@@ -794,7 +827,8 @@
         "teamId": "LAC",
         "rating": 79
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Amir Johnson",
@@ -819,7 +853,8 @@
         "teamId": "PHI",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Anderson Varejao",
@@ -836,7 +871,8 @@
         "teamId": "GSW",
         "rating": 72
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Andray Blatche",
@@ -853,7 +889,8 @@
         "teamId": "BKN",
         "rating": 82
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Andre Drummond",
@@ -885,7 +922,8 @@
         "teamId": "CHI",
         "rating": 78
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Andre Iguodala",
@@ -910,7 +948,8 @@
         "teamId": "MIA",
         "rating": 77
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Andre Miller",
@@ -954,7 +993,8 @@
         "teamId": "SAS",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Andre Roberson",
@@ -971,7 +1011,8 @@
         "teamId": "BKN",
         "rating": 73
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Andrea Bargnani",
@@ -992,7 +1033,8 @@
         "teamId": "BKN",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Andrei Kirilenko",
@@ -1013,7 +1055,8 @@
         "teamId": "BKN",
         "rating": 77
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Andrew Bogut",
@@ -1041,7 +1084,8 @@
         "teamId": "LAL",
         "rating": 73
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Andrew Bynum",
@@ -1061,7 +1105,8 @@
         "teamId": "IND",
         "rating": 72
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Andrew Nembhard",
@@ -1074,7 +1119,8 @@
         "teamId": "IND",
         "rating": 83
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Andrew Toney",
@@ -1087,7 +1133,8 @@
         "teamId": "PHI",
         "rating": 89
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Andrew Wiggins",
@@ -1108,7 +1155,8 @@
         "teamId": "MIA",
         "rating": 82
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Andy Phillip",
@@ -1129,7 +1177,8 @@
         "teamId": "BOS",
         "rating": 80
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Anfernee Simons",
@@ -1142,7 +1191,8 @@
         "teamId": "POR",
         "rating": 84
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Antawn Jamison",
@@ -1171,7 +1221,8 @@
         "teamId": "LAL",
         "rating": 77
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Anthony Bowie",
@@ -1196,7 +1247,8 @@
         "teamId": "NYK",
         "rating": 75
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Anthony Davis",
@@ -1217,7 +1269,8 @@
         "teamId": "DAL",
         "rating": 91
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Anthony Edwards",
@@ -1230,7 +1283,8 @@
         "teamId": "MIN",
         "rating": 94
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Anthony Mason",
@@ -1263,7 +1317,8 @@
         "teamId": "MIL",
         "rating": 81
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Anthony Morrow",
@@ -1300,7 +1355,8 @@
         "teamId": "CHI",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Anthony Parker",
@@ -1325,7 +1381,8 @@
         "teamId": "CLE",
         "rating": 80
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Anthony Peeler",
@@ -1353,7 +1410,8 @@
         "teamId": "WAS",
         "rating": 76
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Anthony Tolliver",
@@ -1406,7 +1464,8 @@
         "teamId": "PHI",
         "rating": 73
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Antoine Carr",
@@ -1439,7 +1498,8 @@
         "teamId": "MEM",
         "rating": 74
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Antoine Walker",
@@ -1468,7 +1528,8 @@
         "teamId": "MIN",
         "rating": 75
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Antonio Davis",
@@ -1493,7 +1554,8 @@
         "teamId": "NYK",
         "rating": 75
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Antonio McDyess",
@@ -1522,7 +1584,8 @@
         "teamId": "SAS",
         "rating": 78
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Archie Clark",
@@ -1551,7 +1614,8 @@
         "teamId": "DET",
         "rating": 76
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Armen Gilliam",
@@ -1583,7 +1647,8 @@
         "teamId": "UTA",
         "rating": 76
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Arnie Risen",
@@ -1599,7 +1664,8 @@
         "teamId": "BOS",
         "rating": 83
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Arron Afflalo",
@@ -1632,7 +1698,8 @@
         "teamId": "SAC",
         "rating": 78
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Artis Gilmore",
@@ -1652,7 +1719,8 @@
         "teamId": "BOS",
         "rating": 74
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Arvydas Sabonis",
@@ -1664,7 +1732,8 @@
         "teamId": "POR",
         "rating": 87
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Ausar Thompson",
@@ -1677,7 +1746,8 @@
         "teamId": "DET",
         "rating": 82
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Austin Carr",
@@ -1697,7 +1767,8 @@
         "teamId": "WAS",
         "rating": 73
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Austin Reaves",
@@ -1710,7 +1781,8 @@
         "teamId": "LAL",
         "rating": 85
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Avery Bradley",
@@ -1747,7 +1819,8 @@
         "teamId": "HOU",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Avery Johnson",
@@ -1779,7 +1852,8 @@
         "teamId": "DAL",
         "rating": 74
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "B.J. Armstrong",
@@ -1803,7 +1877,8 @@
         "teamId": "ORL",
         "rating": 75
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Bailey Howell",
@@ -1828,7 +1903,8 @@
         "teamId": "PHI",
         "rating": 80
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Bam Adebayo",
@@ -1841,7 +1917,8 @@
         "teamId": "MIA",
         "rating": 91
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Baron Davis",
@@ -1873,7 +1950,8 @@
         "teamId": "NYK",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Ben Gordon",
@@ -1897,7 +1975,8 @@
         "teamId": "ORL",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Ben Simmons",
@@ -1918,7 +1997,8 @@
         "teamId": "LAC",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Ben Wallace",
@@ -1947,7 +2027,8 @@
         "teamId": "CLE",
         "rating": 77
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Bennedict Mathurin",
@@ -1960,7 +2041,8 @@
         "teamId": "IND",
         "rating": 83
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Beno Udrih",
@@ -2000,7 +2082,8 @@
         "teamId": "DET",
         "rating": 77
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Benoit Benjamin",
@@ -2044,7 +2127,8 @@
         "teamId": "CLE",
         "rating": 73
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Bernard King",
@@ -2072,7 +2156,8 @@
         "teamId": "WAS",
         "rating": 88
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Bilal Coulibaly",
@@ -2085,7 +2170,8 @@
         "teamId": "WAS",
         "rating": 80
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Bill Bradley",
@@ -2098,7 +2184,8 @@
         "teamId": "NYK",
         "rating": 87
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Bill Bridges",
@@ -2123,7 +2210,8 @@
         "teamId": "GSW",
         "rating": 77
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Bill Cartwright",
@@ -2143,7 +2231,8 @@
         "teamId": "OKC",
         "rating": 74
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Bill Laimbeer",
@@ -2159,7 +2248,8 @@
         "teamId": "DET",
         "rating": 89
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Bill Russell",
@@ -2171,7 +2261,8 @@
         "teamId": "BOS",
         "rating": 98
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Bill Sharman",
@@ -2187,7 +2278,8 @@
         "teamId": "BOS",
         "rating": 92
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Bill Walton",
@@ -2207,7 +2299,8 @@
         "teamId": "BOS",
         "rating": 84
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Bill Wennington",
@@ -2227,7 +2320,8 @@
         "teamId": "CHI",
         "rating": 77
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Billy Cunningham",
@@ -2240,7 +2334,8 @@
         "teamId": "PHI",
         "rating": 93
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Billy Knight",
@@ -2269,7 +2364,8 @@
         "teamId": "SAS",
         "rating": 77
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Billy Paultz",
@@ -2298,7 +2394,8 @@
         "teamId": "UTA",
         "rating": 74
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Bimbo Coles",
@@ -2326,7 +2423,8 @@
         "teamId": "BOS",
         "rating": 73
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Bingo Smith",
@@ -2347,7 +2445,8 @@
         "teamId": "LAC",
         "rating": 76
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Bismack Biyombo",
@@ -2383,7 +2482,8 @@
         "teamId": "SAS",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Blake Griffin",
@@ -2407,7 +2507,8 @@
         "teamId": "BOS",
         "rating": 73
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Blue Edwards",
@@ -2436,7 +2537,8 @@
         "teamId": "MIA",
         "rating": 74
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Bo Outlaw",
@@ -2461,7 +2563,8 @@
         "teamId": "MEM",
         "rating": 78
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Bob Boozer",
@@ -2493,7 +2596,8 @@
         "teamId": "MIL",
         "rating": 81
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Bob Cousy",
@@ -2509,7 +2613,8 @@
         "teamId": "SAC",
         "rating": 70
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Bob Dandridge",
@@ -2526,7 +2631,8 @@
         "teamId": "WAS",
         "rating": 89
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Bob Davies",
@@ -2539,7 +2645,8 @@
         "teamId": "SAC",
         "rating": 91
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Bob Kauffman",
@@ -2564,7 +2671,8 @@
         "teamId": "ATL",
         "rating": 79
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Bob Lanier",
@@ -2580,7 +2688,8 @@
         "teamId": "MIL",
         "rating": 88
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Bob Love",
@@ -2609,7 +2718,8 @@
         "teamId": "OKC",
         "rating": 74
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Bob McAdoo",
@@ -2646,7 +2756,8 @@
         "teamId": "PHI",
         "rating": 75
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Bob Pettit",
@@ -2659,7 +2770,8 @@
         "teamId": "ATL",
         "rating": 96
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Bob Rule",
@@ -2683,7 +2795,8 @@
         "teamId": "MIL",
         "rating": 74
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Bob Sura",
@@ -2712,7 +2825,8 @@
         "teamId": "HOU",
         "rating": 82
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Bobby Gross",
@@ -2728,7 +2842,8 @@
         "teamId": "LAC",
         "rating": 76
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Bobby Jackson",
@@ -2761,7 +2876,8 @@
         "teamId": "HOU",
         "rating": 77
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Bobby Jones",
@@ -2778,7 +2894,8 @@
         "teamId": "PHI",
         "rating": 88
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Bobby Phills",
@@ -2795,7 +2912,8 @@
         "teamId": "CHA",
         "rating": 83
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Bobby Portis",
@@ -2820,7 +2938,8 @@
         "teamId": "MIL",
         "rating": 83
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Bobby Wanzer",
@@ -2832,7 +2951,8 @@
         "teamId": "SAC",
         "rating": 89
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Bogdan Bogdanovic",
@@ -2853,7 +2973,8 @@
         "teamId": "LAC",
         "rating": 82
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Bojan Bogdanovic",
@@ -2886,7 +3007,8 @@
         "teamId": "NYK",
         "rating": 78
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Bonzi Wells",
@@ -2915,7 +3037,8 @@
         "teamId": "NOP",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Boris Diaw",
@@ -2944,7 +3067,8 @@
         "teamId": "UTA",
         "rating": 77
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Brad Daugherty",
@@ -2956,7 +3080,8 @@
         "teamId": "CLE",
         "rating": 91
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Brad Davis",
@@ -2980,7 +3105,8 @@
         "teamId": "DAL",
         "rating": 82
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Brad Miller",
@@ -3012,7 +3138,8 @@
         "teamId": "MIN",
         "rating": 73
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Bradley Beal",
@@ -3032,7 +3159,8 @@
         "teamId": "LAC",
         "rating": 79
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Brandin Podziemski",
@@ -3045,7 +3173,8 @@
         "teamId": "GSW",
         "rating": 82
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Brandon Bass",
@@ -3077,7 +3206,8 @@
         "teamId": "LAC",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Brandon Clarke",
@@ -3090,7 +3220,8 @@
         "teamId": "MEM",
         "rating": 82
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Brandon Ingram",
@@ -3111,7 +3242,8 @@
         "teamId": "TOR",
         "rating": 85
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Brandon Jennings",
@@ -3139,7 +3271,8 @@
         "teamId": "WAS",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Brandon Knight",
@@ -3172,7 +3305,8 @@
         "teamId": "DAL",
         "rating": 72
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Brandon Miller",
@@ -3185,7 +3319,8 @@
         "teamId": "CHA",
         "rating": 84
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Brandon Roy",
@@ -3202,7 +3337,8 @@
         "teamId": "MIN",
         "rating": 71
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Brendan Haywood",
@@ -3226,7 +3362,8 @@
         "teamId": "CLE",
         "rating": 73
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Brent Barry",
@@ -3259,7 +3396,8 @@
         "teamId": "HOU",
         "rating": 76
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Brent Price",
@@ -3283,7 +3421,8 @@
         "teamId": "SAC",
         "rating": 76
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Brevin Knight",
@@ -3327,7 +3466,8 @@
         "teamId": "UTA",
         "rating": 75
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Brian Cardinal",
@@ -3359,7 +3499,8 @@
         "teamId": "DAL",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Brian Grant",
@@ -3388,7 +3529,8 @@
         "teamId": "PHX",
         "rating": 74
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Brian Shaw",
@@ -3425,7 +3567,8 @@
         "teamId": "LAL",
         "rating": 78
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Brian Taylor",
@@ -3450,7 +3593,8 @@
         "teamId": "LAC",
         "rating": 83
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Brian Winters",
@@ -3467,7 +3611,8 @@
         "teamId": "MIL",
         "rating": 88
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Brook Lopez",
@@ -3487,7 +3632,8 @@
         "teamId": "MIL",
         "rating": 87
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Bruce Bowen",
@@ -3512,7 +3658,8 @@
         "teamId": "SAS",
         "rating": 84
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Bruce Brown",
@@ -3545,7 +3692,8 @@
         "teamId": "NOP",
         "rating": 78
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Bryant Reeves",
@@ -3557,7 +3705,8 @@
         "teamId": "MEM",
         "rating": 82
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Bryant Stith",
@@ -3577,7 +3726,8 @@
         "teamId": "CLE",
         "rating": 74
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Bryon Russell",
@@ -3602,7 +3752,8 @@
         "teamId": "DEN",
         "rating": 74
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Buck Williams",
@@ -3622,7 +3773,8 @@
         "teamId": "NYK",
         "rating": 76
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Buddy Hield",
@@ -3651,7 +3803,8 @@
         "teamId": "GSW",
         "rating": 81
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Byron Beck",
@@ -3664,7 +3817,8 @@
         "teamId": "DEN",
         "rating": 83
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Byron Scott",
@@ -3684,7 +3838,8 @@
         "teamId": "MEM",
         "rating": 78
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "C.J. Miles",
@@ -3717,7 +3872,8 @@
         "teamId": "WAS",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Cade Cunningham",
@@ -3730,7 +3886,8 @@
         "teamId": "DET",
         "rating": 90
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Calbert Cheaney",
@@ -3759,7 +3916,8 @@
         "teamId": "GSW",
         "rating": 78
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Caleb Martin",
@@ -3784,7 +3942,8 @@
         "teamId": "DAL",
         "rating": 78
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Calvin Murphy",
@@ -3797,7 +3956,8 @@
         "teamId": "HOU",
         "rating": 90
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Calvin Natt",
@@ -3826,7 +3986,8 @@
         "teamId": "IND",
         "rating": 76
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Cam Thomas",
@@ -3839,7 +4000,8 @@
         "teamId": "BKN",
         "rating": 84
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Cam Whitmore",
@@ -3852,7 +4014,8 @@
         "teamId": "HOU",
         "rating": 80
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Cameron Johnson",
@@ -3869,7 +4032,8 @@
         "teamId": "BKN",
         "rating": 84
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Cameron Payne",
@@ -3905,7 +4069,8 @@
         "teamId": "NYK",
         "rating": 77
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Campy Russell",
@@ -3921,7 +4086,8 @@
         "teamId": "NYK",
         "rating": 81
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Caris LeVert",
@@ -3946,7 +4112,8 @@
         "teamId": "ATL",
         "rating": 79
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Carl Braun",
@@ -3963,7 +4130,8 @@
         "teamId": "BOS",
         "rating": 77
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Carl Landry",
@@ -3991,7 +4159,8 @@
         "teamId": "PHI",
         "rating": 78
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Carlos Boozer",
@@ -4015,7 +4184,8 @@
         "teamId": "LAL",
         "rating": 77
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Carlos Rogers",
@@ -4044,7 +4214,8 @@
         "teamId": "IND",
         "rating": 75
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Carlton Carrington",
@@ -4057,7 +4228,8 @@
         "teamId": "WAS",
         "rating": 79
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Carmelo Anthony",
@@ -4090,7 +4262,8 @@
         "teamId": "LAL",
         "rating": 77
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Caron Butler",
@@ -4135,7 +4308,8 @@
         "teamId": "SAC",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Cason Wallace",
@@ -4148,7 +4322,8 @@
         "teamId": "OKC",
         "rating": 81
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Cazzie Russell",
@@ -4173,7 +4348,8 @@
         "teamId": "CHI",
         "rating": 75
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Cedi Osman",
@@ -4190,7 +4366,8 @@
         "teamId": "SAS",
         "rating": 77
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Cedric Maxwell",
@@ -4211,7 +4388,8 @@
         "teamId": "HOU",
         "rating": 77
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Chandler Parsons",
@@ -4236,7 +4414,8 @@
         "teamId": "ATL",
         "rating": 73
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Channing Frye",
@@ -4269,7 +4448,8 @@
         "teamId": "LAL",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Charles Barkley",
@@ -4289,7 +4469,8 @@
         "teamId": "HOU",
         "rating": 88
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Charles Oakley",
@@ -4318,7 +4499,8 @@
         "teamId": "HOU",
         "rating": 72
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Charles Smith",
@@ -4339,7 +4521,8 @@
         "teamId": "SAS",
         "rating": 76
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Charlie Scott",
@@ -4364,7 +4547,8 @@
         "teamId": "DEN",
         "rating": 78
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Charlie Ward",
@@ -4384,7 +4568,8 @@
         "teamId": "HOU",
         "rating": 75
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Chase Budinger",
@@ -4409,7 +4594,8 @@
         "teamId": "PHX",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Chauncey Billups",
@@ -4445,7 +4631,8 @@
         "teamId": "LAC",
         "rating": 80
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Chet Holmgren",
@@ -4458,7 +4645,8 @@
         "teamId": "OKC",
         "rating": 89
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Chet Walker",
@@ -4474,7 +4662,8 @@
         "teamId": "CHI",
         "rating": 90
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Chris Andersen",
@@ -4503,7 +4692,8 @@
         "teamId": "CLE",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Chris Bosh",
@@ -4520,7 +4710,8 @@
         "teamId": "MIA",
         "rating": 91
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Chris Childs",
@@ -4540,7 +4731,8 @@
         "teamId": "TOR",
         "rating": 78
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Chris Kaman",
@@ -4568,7 +4760,8 @@
         "teamId": "POR",
         "rating": 78
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Chris Morris",
@@ -4589,7 +4782,8 @@
         "teamId": "PHX",
         "rating": 77
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Chris Mullin",
@@ -4606,7 +4800,8 @@
         "teamId": "IND",
         "rating": 82
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Chris Paul",
@@ -4642,7 +4837,8 @@
         "teamId": "SAS",
         "rating": 79
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Chris Webber",
@@ -4671,7 +4867,8 @@
         "teamId": "DET",
         "rating": 77
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Chris Whitney",
@@ -4695,7 +4892,8 @@
         "teamId": "ORL",
         "rating": 75
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Christian Laettner",
@@ -4728,7 +4926,8 @@
         "teamId": "MIA",
         "rating": 74
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Chuck Hayes",
@@ -4749,7 +4948,8 @@
         "teamId": "TOR",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Chuck Person",
@@ -4777,7 +4977,8 @@
         "teamId": "OKC",
         "rating": 73
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Chucky Atkins",
@@ -4821,7 +5022,8 @@
         "teamId": "PHX",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "CJ McCollum",
@@ -4842,7 +5044,8 @@
         "teamId": "WAS",
         "rating": 82
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Clarence Weatherspoon",
@@ -4875,7 +5078,8 @@
         "teamId": "HOU",
         "rating": 75
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Clark Kellogg",
@@ -4888,7 +5092,8 @@
         "teamId": "IND",
         "rating": 86
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Clem Haskins",
@@ -4909,7 +5114,8 @@
         "teamId": "WAS",
         "rating": 79
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Cliff Hagan",
@@ -4922,7 +5128,8 @@
         "teamId": "ATL",
         "rating": 91
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Cliff Levingston",
@@ -4947,7 +5154,8 @@
         "teamId": "DEN",
         "rating": 75
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Cliff Robinson",
@@ -4976,7 +5184,8 @@
         "teamId": "BKN",
         "rating": 77
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Clifford Robinson",
@@ -5005,7 +5214,8 @@
         "teamId": "BKN",
         "rating": 77
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Clint Capela",
@@ -5021,7 +5231,8 @@
         "teamId": "ATL",
         "rating": 85
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Clyde Drexler",
@@ -5038,7 +5249,8 @@
         "teamId": "HOU",
         "rating": 91
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Clyde Lee",
@@ -5059,7 +5271,8 @@
         "teamId": "PHI",
         "rating": 77
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Clyde Lovellette",
@@ -5084,7 +5297,8 @@
         "teamId": "BOS",
         "rating": 79
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Coby White",
@@ -5097,7 +5311,8 @@
         "teamId": "CHI",
         "rating": 84
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Cody Zeller",
@@ -5122,7 +5337,8 @@
         "teamId": "NOP",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Cole Anthony",
@@ -5135,7 +5351,8 @@
         "teamId": "ORL",
         "rating": 81
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Collin Sexton",
@@ -5152,7 +5369,8 @@
         "teamId": "UTA",
         "rating": 84
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Connie Dierking",
@@ -5169,7 +5387,8 @@
         "teamId": "SAC",
         "rating": 83
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Connie Hawkins",
@@ -5190,7 +5409,8 @@
         "teamId": "ATL",
         "rating": 76
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Cooper Flagg",
@@ -5203,7 +5423,8 @@
         "teamId": "DAL",
         "rating": 86
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Corey Brewer",
@@ -5244,7 +5465,8 @@
         "teamId": "SAC",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Corey Kispert",
@@ -5257,7 +5479,8 @@
         "teamId": "WAS",
         "rating": 80
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Corey Maggette",
@@ -5290,7 +5513,8 @@
         "teamId": "DET",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Courtney Lee",
@@ -5331,7 +5555,8 @@
         "teamId": "DAL",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Craig Ehlo",
@@ -5356,7 +5581,8 @@
         "teamId": "OKC",
         "rating": 76
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Craig Hodges",
@@ -5380,7 +5606,8 @@
         "teamId": "CHI",
         "rating": 80
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Curtis Rowe",
@@ -5397,7 +5624,8 @@
         "teamId": "BOS",
         "rating": 79
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Cuttino Mobley",
@@ -5421,7 +5649,8 @@
         "teamId": "LAC",
         "rating": 83
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "D.J. Augustin",
@@ -5473,7 +5702,8 @@
         "teamId": "LAL",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "D'Angelo Russell",
@@ -5498,7 +5728,8 @@
         "teamId": "MIN",
         "rating": 84
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Dale Davis",
@@ -5523,7 +5754,8 @@
         "teamId": "DET",
         "rating": 75
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Dale Ellis",
@@ -5556,7 +5788,8 @@
         "teamId": "CHA",
         "rating": 77
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Dalton Knecht",
@@ -5569,7 +5802,8 @@
         "teamId": "LAL",
         "rating": 80
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Damian Lillard",
@@ -5585,7 +5819,8 @@
         "teamId": "MIL",
         "rating": 89
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Damon Stoudamire",
@@ -5609,7 +5844,8 @@
         "teamId": "SAS",
         "rating": 74
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Dan Issel",
@@ -5622,7 +5858,8 @@
         "teamId": "DEN",
         "rating": 92
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Dan Majerle",
@@ -5643,7 +5880,8 @@
         "teamId": "MIA",
         "rating": 83
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Dan Roundfield",
@@ -5668,7 +5906,8 @@
         "teamId": "WAS",
         "rating": 77
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Dana Barros",
@@ -5692,7 +5931,8 @@
         "teamId": "DET",
         "rating": 78
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Daniel Gafford",
@@ -5712,7 +5952,8 @@
         "teamId": "DAL",
         "rating": 84
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Danilo Gallinari",
@@ -5753,7 +5994,8 @@
         "teamId": "MIL",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Danny Ainge",
@@ -5778,7 +6020,8 @@
         "teamId": "PHX",
         "rating": 82
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Danny Granger",
@@ -5799,7 +6042,8 @@
         "teamId": "MIA",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Danny Green",
@@ -5832,7 +6076,8 @@
         "teamId": "MEM",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Danny Manning",
@@ -5869,7 +6114,8 @@
         "teamId": "DET",
         "rating": 73
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Danny Schayes",
@@ -5905,7 +6151,8 @@
         "teamId": "ORL",
         "rating": 75
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Dante Exum",
@@ -5926,7 +6173,8 @@
         "teamId": "DAL",
         "rating": 80
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Dario Saric",
@@ -5959,7 +6207,8 @@
         "teamId": "DEN",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Darius Garland",
@@ -5971,7 +6220,8 @@
         "teamId": "CLE",
         "rating": 88
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Darius Miles",
@@ -5996,7 +6246,8 @@
         "teamId": "MEM",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Darrell Armstrong",
@@ -6024,7 +6275,8 @@
         "teamId": "BKN",
         "rating": 73
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Darrell Arthur",
@@ -6040,7 +6292,8 @@
         "teamId": "DEN",
         "rating": 78
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Darrell Griffith",
@@ -6052,7 +6305,8 @@
         "teamId": "UTA",
         "rating": 87
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Darrell Imhoff",
@@ -6084,7 +6338,8 @@
         "teamId": "POR",
         "rating": 76
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Darren Collison",
@@ -6116,7 +6371,8 @@
         "teamId": "LAL",
         "rating": 73
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Darryl Dawkins",
@@ -6140,7 +6396,8 @@
         "teamId": "DET",
         "rating": 73
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Darwin Cook",
@@ -6165,7 +6422,8 @@
         "teamId": "DEN",
         "rating": 77
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Dave Bing",
@@ -6186,7 +6444,8 @@
         "teamId": "BOS",
         "rating": 75
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Dave Corzine",
@@ -6214,7 +6473,8 @@
         "teamId": "OKC",
         "rating": 74
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Dave Cowens",
@@ -6231,7 +6491,8 @@
         "teamId": "MIL",
         "rating": 77
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Dave DeBusschere",
@@ -6248,7 +6509,8 @@
         "teamId": "NYK",
         "rating": 92
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Dave Twardzik",
@@ -6260,7 +6522,8 @@
         "teamId": "POR",
         "rating": 82
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "David Lee",
@@ -6289,7 +6552,8 @@
         "teamId": "SAS",
         "rating": 78
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "David Robinson",
@@ -6301,7 +6565,8 @@
         "teamId": "SAS",
         "rating": 97
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "David Thompson",
@@ -6318,7 +6583,8 @@
         "teamId": "OKC",
         "rating": 81
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "David Wesley",
@@ -6351,7 +6617,8 @@
         "teamId": "CLE",
         "rating": 74
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "David West",
@@ -6375,7 +6642,8 @@
         "teamId": "GSW",
         "rating": 79
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Davis Bertans",
@@ -6404,7 +6672,8 @@
         "teamId": "CHA",
         "rating": 77
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "De'Aaron Fox",
@@ -6420,7 +6689,8 @@
         "teamId": "SAS",
         "rating": 88
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "De'Andre Hunter",
@@ -6437,7 +6707,8 @@
         "teamId": "CLE",
         "rating": 82
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "De'Anthony Melton",
@@ -6462,7 +6733,8 @@
         "teamId": "GSW",
         "rating": 80
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Dean Garrett",
@@ -6482,7 +6754,8 @@
         "teamId": "GSW",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Dean Wade",
@@ -6495,7 +6768,8 @@
         "teamId": "CLE",
         "rating": 79
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Deandre Ayton",
@@ -6511,7 +6785,8 @@
         "teamId": "POR",
         "rating": 84
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "DeAndre Jordan",
@@ -6547,7 +6822,8 @@
         "teamId": "DEN",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Dee Brown",
@@ -6568,7 +6844,8 @@
         "teamId": "ORL",
         "rating": 77
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Dejounte Murray",
@@ -6589,7 +6866,8 @@
         "teamId": "NOP",
         "rating": 84
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Dell Curry",
@@ -6617,7 +6895,8 @@
         "teamId": "TOR",
         "rating": 79
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "DeMar DeRozan",
@@ -6642,7 +6921,8 @@
         "teamId": "SAC",
         "rating": 85
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "DeMarcus Cousins",
@@ -6679,7 +6959,8 @@
         "teamId": "DEN",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "DeMarre Carroll",
@@ -6720,7 +7001,8 @@
         "teamId": "SAS",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Deni Avdija",
@@ -6737,7 +7019,8 @@
         "teamId": "POR",
         "rating": 84
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Dennis Johnson",
@@ -6758,7 +7041,8 @@
         "teamId": "BOS",
         "rating": 90
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Dennis Rodman",
@@ -6787,7 +7071,8 @@
         "teamId": "DAL",
         "rating": 73
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Dennis Schroder",
@@ -6831,7 +7116,8 @@
         "teamId": "DET",
         "rating": 79
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Dennis Scott",
@@ -6864,7 +7150,8 @@
         "teamId": "MEM",
         "rating": 73
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Dereck Lively II",
@@ -6876,7 +7163,8 @@
         "teamId": "DAL",
         "rating": 82
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Derek Fisher",
@@ -6904,7 +7192,8 @@
         "teamId": "DAL",
         "rating": 72
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Derek Harper",
@@ -6929,7 +7218,8 @@
         "teamId": "LAL",
         "rating": 76
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Derek Smith",
@@ -6958,7 +7248,8 @@
         "teamId": "BOS",
         "rating": 76
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Deron Williams",
@@ -6982,7 +7273,8 @@
         "teamId": "CLE",
         "rating": 73
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Derrick Coleman",
@@ -7007,7 +7299,8 @@
         "teamId": "DET",
         "rating": 75
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Derrick Favors",
@@ -7032,7 +7325,8 @@
         "teamId": "OKC",
         "rating": 77
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Derrick Jones Jr.",
@@ -7065,7 +7359,8 @@
         "teamId": "LAC",
         "rating": 81
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Derrick Rose",
@@ -7097,7 +7392,8 @@
         "teamId": "MEM",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Derrick White",
@@ -7114,7 +7410,8 @@
         "teamId": "BOS",
         "rating": 88
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "DeShawn Stevenson",
@@ -7146,7 +7443,8 @@
         "teamId": "ATL",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Desmond Bane",
@@ -7159,7 +7457,8 @@
         "teamId": "MEM",
         "rating": 87
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Desmond Mason",
@@ -7184,7 +7483,8 @@
         "teamId": "SAC",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Detlef Schrempf",
@@ -7209,7 +7509,8 @@
         "teamId": "POR",
         "rating": 77
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Devean George",
@@ -7230,7 +7531,8 @@
         "teamId": "GSW",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Devin Booker",
@@ -7243,7 +7545,8 @@
         "teamId": "PHX",
         "rating": 94
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Devin Harris",
@@ -7271,7 +7574,8 @@
         "teamId": "DEN",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Devin Vassell",
@@ -7284,7 +7588,8 @@
         "teamId": "SAS",
         "rating": 84
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Devonte' Graham",
@@ -7305,7 +7610,8 @@
         "teamId": "SAS",
         "rating": 78
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Dick Barnett",
@@ -7326,7 +7632,8 @@
         "teamId": "NYK",
         "rating": 88
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Dick Van Arsdale",
@@ -7343,7 +7650,8 @@
         "teamId": "PHX",
         "rating": 89
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Dikembe Mutombo",
@@ -7375,7 +7683,8 @@
         "teamId": "HOU",
         "rating": 79
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Dillon Brooks",
@@ -7392,7 +7701,8 @@
         "teamId": "HOU",
         "rating": 82
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Dino Radja",
@@ -7405,7 +7715,8 @@
         "teamId": "BOS",
         "rating": 86
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Dirk Nowitzki",
@@ -7418,7 +7729,8 @@
         "teamId": "DAL",
         "rating": 97
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Doc Rivers",
@@ -7442,7 +7754,8 @@
         "teamId": "SAS",
         "rating": 77
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Dolph Schayes",
@@ -7455,7 +7768,8 @@
         "teamId": "PHI",
         "rating": 94
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Domantas Sabonis",
@@ -7476,7 +7790,8 @@
         "teamId": "SAC",
         "rating": 91
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Dominique Wilkins",
@@ -7504,7 +7819,8 @@
         "teamId": "ORL",
         "rating": 75
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Don Chaney",
@@ -7521,7 +7837,8 @@
         "teamId": "LAL",
         "rating": 78
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Don Kojis",
@@ -7553,7 +7870,8 @@
         "teamId": "SAC",
         "rating": 76
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Don MacLean",
@@ -7586,7 +7904,8 @@
         "teamId": "MIA",
         "rating": 74
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Don Nelson",
@@ -7607,7 +7926,8 @@
         "teamId": "BOS",
         "rating": 83
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Don Ohl",
@@ -7628,7 +7948,8 @@
         "teamId": "ATL",
         "rating": 82
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Donald Royal",
@@ -7657,7 +7978,8 @@
         "teamId": "CHA",
         "rating": 75
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Donovan Clingan",
@@ -7669,7 +7991,8 @@
         "teamId": "POR",
         "rating": 80
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Donovan Mitchell",
@@ -7686,7 +8009,8 @@
         "teamId": "CLE",
         "rating": 94
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Donte DiVincenzo",
@@ -7715,7 +8039,8 @@
         "teamId": "MIN",
         "rating": 83
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Donyell Marshall",
@@ -7756,7 +8081,8 @@
         "teamId": "PHI",
         "rating": 73
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Dorian Finney-Smith",
@@ -7777,7 +8103,8 @@
         "teamId": "LAL",
         "rating": 81
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Doug Christie",
@@ -7814,7 +8141,8 @@
         "teamId": "LAC",
         "rating": 72
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Doug Collins",
@@ -7827,7 +8155,8 @@
         "teamId": "PHI",
         "rating": 89
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Doug West",
@@ -7844,7 +8173,8 @@
         "teamId": "MEM",
         "rating": 74
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Draymond Green",
@@ -7857,7 +8187,8 @@
         "teamId": "GSW",
         "rating": 92
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Drazen Petrovic",
@@ -7873,7 +8204,8 @@
         "teamId": "BKN",
         "rating": 90
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Drew Gooden",
@@ -7922,7 +8254,8 @@
         "teamId": "WAS",
         "rating": 78
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Duncan Robinson",
@@ -7935,7 +8268,8 @@
         "teamId": "MIA",
         "rating": 81
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Dwight Howard",
@@ -7971,7 +8305,8 @@
         "teamId": "PHI",
         "rating": 77
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Dwyane Wade",
@@ -7992,7 +8327,8 @@
         "teamId": "CLE",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Dylan Harper",
@@ -8005,7 +8341,8 @@
         "teamId": "SAS",
         "rating": 83
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Dyson Daniels",
@@ -8022,7 +8359,8 @@
         "teamId": "ATL",
         "rating": 85
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "E'Twaun Moore",
@@ -8051,7 +8389,8 @@
         "teamId": "PHX",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Earl Monroe",
@@ -8068,7 +8407,8 @@
         "teamId": "NYK",
         "rating": 90
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Earl Watson",
@@ -8100,7 +8440,8 @@
         "teamId": "POR",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Ed Macauley",
@@ -8117,7 +8458,8 @@
         "teamId": "ATL",
         "rating": 89
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Ed Pinckney",
@@ -8154,7 +8496,8 @@
         "teamId": "MIA",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Eddie House",
@@ -8199,7 +8542,8 @@
         "teamId": "NYK",
         "rating": 77
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Eddie Johnson",
@@ -8232,7 +8576,8 @@
         "teamId": "HOU",
         "rating": 79
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Eddie Jones",
@@ -8261,7 +8606,8 @@
         "teamId": "DAL",
         "rating": 74
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Eddy Curry",
@@ -8285,7 +8631,8 @@
         "teamId": "DAL",
         "rating": 72
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Eduardo Najera",
@@ -8314,7 +8661,8 @@
         "teamId": "CHA",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Elden Campbell",
@@ -8347,7 +8695,8 @@
         "teamId": "BKN",
         "rating": 73
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Elfrid Payton",
@@ -8371,7 +8720,8 @@
         "teamId": "NYK",
         "rating": 81
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Elgin Baylor",
@@ -8383,7 +8733,8 @@
         "teamId": "LAL",
         "rating": 96
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Elton Brand",
@@ -8412,7 +8763,8 @@
         "teamId": "ATL",
         "rating": 77
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Elvin Hayes",
@@ -8429,7 +8781,8 @@
         "teamId": "HOU",
         "rating": 91
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Emeka Okafor",
@@ -8450,7 +8803,8 @@
         "teamId": "WAS",
         "rating": 80
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Enes Freedom",
@@ -8478,7 +8832,8 @@
         "teamId": "BOS",
         "rating": 79
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Eric Bledsoe",
@@ -8503,7 +8858,8 @@
         "teamId": "NOP",
         "rating": 80
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Eric Gordon",
@@ -8531,7 +8887,8 @@
         "teamId": "PHI",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Eric Piatkowski",
@@ -8556,7 +8913,8 @@
         "teamId": "PHX",
         "rating": 75
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Eric Snow",
@@ -8576,7 +8934,8 @@
         "teamId": "CLE",
         "rating": 79
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Eric Williams",
@@ -8613,7 +8972,8 @@
         "teamId": "CHA",
         "rating": 73
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Erick Dampier",
@@ -8641,7 +9001,8 @@
         "teamId": "ATL",
         "rating": 74
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Ernie DiGregorio",
@@ -8661,7 +9022,8 @@
         "teamId": "BOS",
         "rating": 73
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Ersan Ilyasova",
@@ -8697,7 +9059,8 @@
         "teamId": "UTA",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Etan Thomas",
@@ -8718,7 +9081,8 @@
         "teamId": "ATL",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Evan Fournier",
@@ -8747,7 +9111,8 @@
         "teamId": "DET",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Evan Mobley",
@@ -8760,7 +9125,8 @@
         "teamId": "CLE",
         "rating": 89
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Fabricio Oberto",
@@ -8780,7 +9146,8 @@
         "teamId": "POR",
         "rating": 73
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Fat Lever",
@@ -8801,7 +9168,8 @@
         "teamId": "DAL",
         "rating": 80
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Felton Spencer",
@@ -8833,7 +9201,8 @@
         "teamId": "NYK",
         "rating": 73
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Flynn Robinson",
@@ -8862,7 +9231,8 @@
         "teamId": "WAS",
         "rating": 76
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Frank Johnson",
@@ -8882,7 +9252,8 @@
         "teamId": "PHX",
         "rating": 79
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Frank Ramsey",
@@ -8895,7 +9266,8 @@
         "teamId": "BOS",
         "rating": 87
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Franz Wagner",
@@ -8908,7 +9280,8 @@
         "teamId": "ORL",
         "rating": 88
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Fred Brown",
@@ -8921,7 +9294,8 @@
         "teamId": "OKC",
         "rating": 88
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Fred VanVleet",
@@ -8937,7 +9311,8 @@
         "teamId": "HOU",
         "rating": 85
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Freeman Williams",
@@ -8961,7 +9336,8 @@
         "teamId": "WAS",
         "rating": 75
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Gabe Vincent",
@@ -8978,7 +9354,8 @@
         "teamId": "LAL",
         "rating": 77
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Gail Goodrich",
@@ -8999,7 +9376,8 @@
         "teamId": "UTA",
         "rating": 83
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Gar Heard",
@@ -9023,7 +9401,8 @@
         "teamId": "PHX",
         "rating": 83
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Gary Harris",
@@ -9039,7 +9418,8 @@
         "teamId": "ORL",
         "rating": 79
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Gary Payton",
@@ -9067,7 +9447,8 @@
         "teamId": "MIA",
         "rating": 80
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Gary Trent Jr.",
@@ -9088,7 +9469,8 @@
         "teamId": "MIL",
         "rating": 81
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Gene Banks",
@@ -9105,7 +9487,8 @@
         "teamId": "CHI",
         "rating": 80
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Gene Shue",
@@ -9130,7 +9513,8 @@
         "teamId": "WAS",
         "rating": 77
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Geoff Petrie",
@@ -9143,7 +9527,8 @@
         "teamId": "POR",
         "rating": 89
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "George Gervin",
@@ -9160,7 +9545,8 @@
         "teamId": "CHI",
         "rating": 80
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "George Hill",
@@ -9201,7 +9587,8 @@
         "teamId": "PHI",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "George Lynch",
@@ -9230,7 +9617,8 @@
         "teamId": "NOP",
         "rating": 80
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "George McGinnis",
@@ -9251,7 +9639,8 @@
         "teamId": "DEN",
         "rating": 84
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "George Mikan",
@@ -9263,7 +9652,8 @@
         "teamId": "LAL",
         "rating": 96
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "George Yardley",
@@ -9280,7 +9670,8 @@
         "teamId": "PHI",
         "rating": 87
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Georges Niang",
@@ -9309,7 +9700,8 @@
         "teamId": "ATL",
         "rating": 78
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Gerald Henderson",
@@ -9345,7 +9737,8 @@
         "teamId": "HOU",
         "rating": 74
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Gerald Henderson Jr.",
@@ -9366,7 +9759,8 @@
         "teamId": "PHI",
         "rating": 79
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Gerald Wallace",
@@ -9395,7 +9789,8 @@
         "teamId": "BOS",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Gerald Wilkins",
@@ -9420,7 +9815,8 @@
         "teamId": "ORL",
         "rating": 78
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Gheorghe Muresan",
@@ -9436,7 +9832,8 @@
         "teamId": "BKN",
         "rating": 75
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Giannis Antetokounmpo",
@@ -9449,7 +9846,8 @@
         "teamId": "MIL",
         "rating": 98
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Gilbert Arenas",
@@ -9474,7 +9872,8 @@
         "teamId": "MEM",
         "rating": 71
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Glen Davis",
@@ -9495,7 +9894,8 @@
         "teamId": "LAC",
         "rating": 77
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Glen Rice",
@@ -9527,7 +9927,8 @@
         "teamId": "LAC",
         "rating": 74
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Glenn Robinson",
@@ -9551,7 +9952,8 @@
         "teamId": "SAS",
         "rating": 77
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Goran Dragic",
@@ -9588,7 +9990,8 @@
         "teamId": "MIL",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Gordon Hayward",
@@ -9613,7 +10016,8 @@
         "teamId": "OKC",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Gorgui Dieng",
@@ -9638,7 +10042,8 @@
         "teamId": "ATL",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Gradey Dick",
@@ -9651,7 +10056,8 @@
         "teamId": "TOR",
         "rating": 80
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Grant Hill",
@@ -9676,7 +10082,8 @@
         "teamId": "LAC",
         "rating": 73
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Grant Long",
@@ -9705,7 +10112,8 @@
         "teamId": "BOS",
         "rating": 74
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Grant Williams",
@@ -9726,7 +10134,8 @@
         "teamId": "CHA",
         "rating": 80
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Grayson Allen",
@@ -9751,7 +10160,8 @@
         "teamId": "PHX",
         "rating": 83
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Greg Anthony",
@@ -9783,7 +10193,8 @@
         "teamId": "MIL",
         "rating": 75
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Greg Ballard",
@@ -9804,7 +10215,8 @@
         "teamId": "OKC",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Greg Kite",
@@ -9840,7 +10252,8 @@
         "teamId": "IND",
         "rating": 73
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Greg Monroe",
@@ -9885,7 +10298,8 @@
         "teamId": "UTA",
         "rating": 72
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Greg Ostertag",
@@ -9901,7 +10315,8 @@
         "teamId": "SAC",
         "rating": 74
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Greivis Vasquez",
@@ -9934,7 +10349,8 @@
         "teamId": "BKN",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Gus Johnson",
@@ -9955,7 +10371,8 @@
         "teamId": "IND",
         "rating": 76
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Gus Williams",
@@ -9979,7 +10396,8 @@
         "teamId": "ATL",
         "rating": 74
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Guy Rodgers",
@@ -10003,7 +10421,8 @@
         "teamId": "MIL",
         "rating": 75
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Hakeem Olajuwon",
@@ -10019,7 +10438,8 @@
         "teamId": "TOR",
         "rating": 74
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Hakim Warrick",
@@ -10052,7 +10472,8 @@
         "teamId": "CHA",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Hal Greer",
@@ -10065,7 +10486,8 @@
         "teamId": "PHI",
         "rating": 93
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Happy Hairston",
@@ -10086,7 +10508,8 @@
         "teamId": "LAL",
         "rating": 85
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Harrison Barnes",
@@ -10111,7 +10534,8 @@
         "teamId": "SAS",
         "rating": 80
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Harry Gallatin",
@@ -10128,7 +10552,8 @@
         "teamId": "DET",
         "rating": 82
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Harvey Grant",
@@ -10149,7 +10574,8 @@
         "teamId": "PHI",
         "rating": 76
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Hassan Whiteside",
@@ -10173,7 +10599,8 @@
         "teamId": "UTA",
         "rating": 79
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Hedo Turkoglu",
@@ -10206,7 +10633,8 @@
         "teamId": "LAC",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Herb Jones",
@@ -10219,7 +10647,8 @@
         "teamId": "NOP",
         "rating": 84
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Herb Williams",
@@ -10244,7 +10673,8 @@
         "teamId": "TOR",
         "rating": 71
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Herm Gilliam",
@@ -10273,7 +10703,8 @@
         "teamId": "POR",
         "rating": 78
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Hersey Hawkins",
@@ -10297,7 +10728,8 @@
         "teamId": "CHI",
         "rating": 75
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Horace Grant",
@@ -10322,7 +10754,8 @@
         "teamId": "LAL",
         "rating": 78
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Hot Rod Williams",
@@ -10343,7 +10776,8 @@
         "teamId": "DAL",
         "rating": 75
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Howard Eisley",
@@ -10383,7 +10817,8 @@
         "teamId": "DEN",
         "rating": 74
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Iman Shumpert",
@@ -10412,7 +10847,8 @@
         "teamId": "BKN",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Immanuel Quickley",
@@ -10429,7 +10865,8 @@
         "teamId": "TOR",
         "rating": 84
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Isaac Okoro",
@@ -10442,7 +10879,8 @@
         "teamId": "CLE",
         "rating": 80
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Isaiah Hartenstein",
@@ -10474,7 +10912,8 @@
         "teamId": "OKC",
         "rating": 85
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Isaiah Joe",
@@ -10490,7 +10929,8 @@
         "teamId": "OKC",
         "rating": 81
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Isaiah Rider",
@@ -10519,7 +10959,8 @@
         "teamId": "DEN",
         "rating": 75
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Isaiah Stewart",
@@ -10532,7 +10973,8 @@
         "teamId": "DET",
         "rating": 81
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Isaiah Thomas",
@@ -10580,7 +11022,8 @@
         "teamId": "CHA",
         "rating": 73
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Ish Smith",
@@ -10640,7 +11083,8 @@
         "teamId": "DEN",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Isiah Thomas",
@@ -10652,7 +11096,8 @@
         "teamId": "DET",
         "rating": 95
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Ivica Zubac",
@@ -10668,7 +11113,8 @@
         "teamId": "LAC",
         "rating": 85
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "J.J. Barea",
@@ -10684,7 +11130,8 @@
         "teamId": "MIN",
         "rating": 80
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "J.J. Hickson",
@@ -10713,7 +11160,8 @@
         "teamId": "WAS",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "J.R. Reid",
@@ -10746,7 +11194,8 @@
         "teamId": "CLE",
         "rating": 74
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "J.R. Smith",
@@ -10775,7 +11224,8 @@
         "teamId": "LAL",
         "rating": 73
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Ja Morant",
@@ -10787,7 +11237,8 @@
         "teamId": "MEM",
         "rating": 92
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Jabari Smith Jr.",
@@ -10800,7 +11251,8 @@
         "teamId": "HOU",
         "rating": 82
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Jack Marin",
@@ -10825,7 +11277,8 @@
         "teamId": "CHI",
         "rating": 77
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Jack Sikma",
@@ -10841,7 +11294,8 @@
         "teamId": "MIL",
         "rating": 85
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Jack Twyman",
@@ -10854,7 +11308,8 @@
         "teamId": "SAC",
         "rating": 90
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Jaden Ivey",
@@ -10867,7 +11322,8 @@
         "teamId": "DET",
         "rating": 83
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Jaden McDaniels",
@@ -10880,7 +11336,8 @@
         "teamId": "MIN",
         "rating": 84
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Jae Crowder",
@@ -10925,7 +11382,8 @@
         "teamId": "SAC",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Jaime Jaquez Jr.",
@@ -10938,7 +11396,8 @@
         "teamId": "MIA",
         "rating": 82
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Jakob Poeltl",
@@ -10954,7 +11413,8 @@
         "teamId": "SAS",
         "rating": 84
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Jalen Brunson",
@@ -10970,7 +11430,8 @@
         "teamId": "NYK",
         "rating": 94
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Jalen Duren",
@@ -10982,7 +11443,8 @@
         "teamId": "DET",
         "rating": 84
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Jalen Green",
@@ -10994,7 +11456,8 @@
         "teamId": "HOU",
         "rating": 84
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Jalen Johnson",
@@ -11007,7 +11470,8 @@
         "teamId": "ATL",
         "rating": 88
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Jalen Rose",
@@ -11040,7 +11504,8 @@
         "teamId": "PHX",
         "rating": 75
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Jalen Suggs",
@@ -11053,7 +11518,8 @@
         "teamId": "ORL",
         "rating": 84
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Jalen Williams",
@@ -11066,7 +11532,8 @@
         "teamId": "OKC",
         "rating": 89
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Jamaal Magloire",
@@ -11106,7 +11573,8 @@
         "teamId": "TOR",
         "rating": 72
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Jamaal Wilkes",
@@ -11127,7 +11595,8 @@
         "teamId": "LAC",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Jamal Crawford",
@@ -11172,7 +11641,8 @@
         "teamId": "BKN",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Jamal Mashburn",
@@ -11196,7 +11666,8 @@
         "teamId": "NOP",
         "rating": 88
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Jamal Murray",
@@ -11209,7 +11680,8 @@
         "teamId": "DEN",
         "rating": 91
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Jamario Moon",
@@ -11238,7 +11710,8 @@
         "teamId": "CHA",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Jameer Nelson",
@@ -11270,7 +11743,8 @@
         "teamId": "DET",
         "rating": 73
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "James Harden",
@@ -11299,7 +11773,8 @@
         "teamId": "LAC",
         "rating": 87
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "James Posey",
@@ -11336,7 +11811,8 @@
         "teamId": "IND",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "James Silas",
@@ -11353,7 +11829,8 @@
         "teamId": "CLE",
         "rating": 77
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "James Worthy",
@@ -11366,7 +11843,8 @@
         "teamId": "LAL",
         "rating": 93
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "JaMychal Green",
@@ -11395,7 +11873,8 @@
         "teamId": "GSW",
         "rating": 77
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Jared McCain",
@@ -11408,7 +11887,8 @@
         "teamId": "PHI",
         "rating": 82
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Jaren Jackson Jr.",
@@ -11421,7 +11901,8 @@
         "teamId": "MEM",
         "rating": 90
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Jarred Vanderbilt",
@@ -11446,7 +11927,8 @@
         "teamId": "LAL",
         "rating": 81
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Jarrett Allen",
@@ -11462,7 +11944,8 @@
         "teamId": "CLE",
         "rating": 88
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Jarrett Jack",
@@ -11503,7 +11986,8 @@
         "teamId": "NYK",
         "rating": 78
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Jarvis Hayes",
@@ -11524,7 +12008,8 @@
         "teamId": "BKN",
         "rating": 79
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Jason Collins",
@@ -11556,7 +12041,8 @@
         "teamId": "WAS",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Jason Kapono",
@@ -11589,7 +12075,8 @@
         "teamId": "LAL",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Jason Kidd",
@@ -11613,7 +12100,8 @@
         "teamId": "NYK",
         "rating": 78
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Jason Richardson",
@@ -11642,7 +12130,8 @@
         "teamId": "PHI",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Jason Smith",
@@ -11675,7 +12164,8 @@
         "teamId": "MIL",
         "rating": 73
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Jason Terry",
@@ -11708,7 +12198,8 @@
         "teamId": "MIL",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Jason Williams",
@@ -11732,7 +12223,8 @@
         "teamId": "ORL",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "JaVale McGee",
@@ -11776,7 +12268,8 @@
         "teamId": "SAC",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Jay Vincent",
@@ -11809,7 +12302,8 @@
         "teamId": "LAL",
         "rating": 75
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Jaylen Brown",
@@ -11822,7 +12316,8 @@
         "teamId": "BOS",
         "rating": 93
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Jaylen Wells",
@@ -11835,7 +12330,8 @@
         "teamId": "MEM",
         "rating": 80
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Jayson Tatum",
@@ -11848,7 +12344,8 @@
         "teamId": "BOS",
         "rating": 95
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Jayson Williams",
@@ -11865,7 +12362,8 @@
         "teamId": "BKN",
         "rating": 86
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Jeff Green",
@@ -11918,7 +12416,8 @@
         "teamId": "DEN",
         "rating": 79
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Jeff Hornacek",
@@ -11939,7 +12438,8 @@
         "teamId": "UTA",
         "rating": 88
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Jeff Malone",
@@ -11963,7 +12463,8 @@
         "teamId": "MIA",
         "rating": 75
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Jeff Mullins",
@@ -11980,7 +12481,8 @@
         "teamId": "GSW",
         "rating": 87
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Jeff Ruland",
@@ -12001,7 +12503,8 @@
         "teamId": "DET",
         "rating": 73
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Jeff Teague",
@@ -12029,7 +12532,8 @@
         "teamId": "MIL",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Jerami Grant",
@@ -12058,7 +12562,8 @@
         "teamId": "POR",
         "rating": 85
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Jeremy Lamb",
@@ -12083,7 +12588,8 @@
         "teamId": "SAC",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Jeremy Lin",
@@ -12123,7 +12629,8 @@
         "teamId": "TOR",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Jeremy Sochan",
@@ -12136,7 +12643,8 @@
         "teamId": "SAS",
         "rating": 82
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Jermaine O'Neal",
@@ -12173,7 +12681,8 @@
         "teamId": "GSW",
         "rating": 78
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Jerome Kersey",
@@ -12205,7 +12714,8 @@
         "teamId": "MIL",
         "rating": 74
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Jerome Williams",
@@ -12230,7 +12740,8 @@
         "teamId": "NYK",
         "rating": 76
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Jerry Lucas",
@@ -12251,7 +12762,8 @@
         "teamId": "NYK",
         "rating": 88
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Jerry Reynolds",
@@ -12272,7 +12784,8 @@
         "teamId": "ORL",
         "rating": 82
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Jerry Sloan",
@@ -12289,7 +12802,8 @@
         "teamId": "CHI",
         "rating": 90
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Jerry Stackhouse",
@@ -12330,7 +12844,8 @@
         "teamId": "BKN",
         "rating": 74
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Jerry West",
@@ -12343,7 +12858,8 @@
         "teamId": "LAL",
         "rating": 97
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Jim Barnett",
@@ -12380,7 +12896,8 @@
         "teamId": "PHI",
         "rating": 75
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Jim Jackson",
@@ -12437,7 +12954,8 @@
         "teamId": "LAL",
         "rating": 73
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Jim King",
@@ -12462,7 +12980,8 @@
         "teamId": "CHI",
         "rating": 77
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Jim Loscutoff",
@@ -12475,7 +12994,8 @@
         "teamId": "BOS",
         "rating": 81
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Jim McMillian",
@@ -12499,7 +13019,8 @@
         "teamId": "POR",
         "rating": 76
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Jim Paxson",
@@ -12516,7 +13037,8 @@
         "teamId": "BOS",
         "rating": 79
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Jim Pollard",
@@ -12529,7 +13051,8 @@
         "teamId": "LAL",
         "rating": 89
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Jimmy Butler",
@@ -12558,7 +13081,8 @@
         "teamId": "GSW",
         "rating": 87
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Jimmy Jones",
@@ -12575,7 +13099,8 @@
         "teamId": "WAS",
         "rating": 80
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Jimmy Walker",
@@ -12596,7 +13121,8 @@
         "teamId": "SAC",
         "rating": 82
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "JJ Redick",
@@ -12628,7 +13154,8 @@
         "teamId": "DAL",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Jo Jo White",
@@ -12648,7 +13175,8 @@
         "teamId": "SAC",
         "rating": 76
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Joakim Noah",
@@ -12672,7 +13200,8 @@
         "teamId": "LAC",
         "rating": 72
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Joe Barry Carroll",
@@ -12700,7 +13229,8 @@
         "teamId": "PHX",
         "rating": 74
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Joe Caldwell",
@@ -12717,7 +13247,8 @@
         "teamId": "ATL",
         "rating": 88
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Joe Dumars",
@@ -12730,7 +13261,8 @@
         "teamId": "DET",
         "rating": 91
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Joe Harris",
@@ -12751,7 +13283,8 @@
         "teamId": "DET",
         "rating": 72
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Joe Ingles",
@@ -12776,7 +13309,8 @@
         "teamId": "MIN",
         "rating": 73
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Joe Johnson",
@@ -12813,7 +13347,8 @@
         "teamId": "HOU",
         "rating": 73
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Joe Smith",
@@ -12870,7 +13405,8 @@
         "teamId": "LAL",
         "rating": 73
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Joel Embiid",
@@ -12882,7 +13418,8 @@
         "teamId": "PHI",
         "rating": 97
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Joel Przybilla",
@@ -12906,7 +13443,8 @@
         "teamId": "CHA",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "John Block",
@@ -12943,7 +13481,8 @@
         "teamId": "CHI",
         "rating": 76
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "John Collins",
@@ -12960,7 +13499,8 @@
         "teamId": "UTA",
         "rating": 83
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "John Drew",
@@ -12976,7 +13516,8 @@
         "teamId": "UTA",
         "rating": 85
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "John Gianelli",
@@ -13001,7 +13542,8 @@
         "teamId": "UTA",
         "rating": 77
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "John Havlicek",
@@ -13014,7 +13556,8 @@
         "teamId": "BOS",
         "rating": 95
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "John Henson",
@@ -13035,7 +13578,8 @@
         "teamId": "DET",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "John Johnson",
@@ -13059,7 +13603,8 @@
         "teamId": "OKC",
         "rating": 84
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "John Paxson",
@@ -13075,7 +13620,8 @@
         "teamId": "CHI",
         "rating": 83
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "John Salley",
@@ -13104,7 +13650,8 @@
         "teamId": "LAL",
         "rating": 72
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "John Shumate",
@@ -13137,7 +13684,8 @@
         "teamId": "OKC",
         "rating": 76
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "John Starks",
@@ -13161,7 +13709,8 @@
         "teamId": "UTA",
         "rating": 77
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "John Stockton",
@@ -13173,7 +13722,8 @@
         "teamId": "UTA",
         "rating": 96
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "John Wall",
@@ -13193,7 +13743,8 @@
         "teamId": "LAC",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "John Williamson",
@@ -13214,7 +13765,8 @@
         "teamId": "WAS",
         "rating": 77
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Johnny Dawkins",
@@ -13234,7 +13786,8 @@
         "teamId": "DET",
         "rating": 75
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Johnny Green",
@@ -13263,7 +13816,8 @@
         "teamId": "SAC",
         "rating": 83
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Johnny Kerr",
@@ -13279,7 +13833,8 @@
         "teamId": "WAS",
         "rating": 82
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Johnny Moore",
@@ -13295,7 +13850,8 @@
         "teamId": "BKN",
         "rating": 73
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Johnny Newman",
@@ -13332,7 +13888,8 @@
         "teamId": "DAL",
         "rating": 76
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Jon Barry",
@@ -13372,7 +13929,8 @@
         "teamId": "HOU",
         "rating": 79
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Jon Koncak",
@@ -13388,7 +13946,8 @@
         "teamId": "ORL",
         "rating": 74
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Jon McGlocklin",
@@ -13405,7 +13964,8 @@
         "teamId": "MIL",
         "rating": 85
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Jonas Jerebko",
@@ -13430,7 +13990,8 @@
         "teamId": "GSW",
         "rating": 78
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Jonas Valanciunas",
@@ -13458,7 +14019,8 @@
         "teamId": "SAC",
         "rating": 80
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Jonathan Isaac",
@@ -13471,7 +14033,8 @@
         "teamId": "ORL",
         "rating": 83
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Jonathan Kuminga",
@@ -13484,7 +14047,8 @@
         "teamId": "GSW",
         "rating": 83
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Jordan Clarkson",
@@ -13505,7 +14069,8 @@
         "teamId": "UTA",
         "rating": 85
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Jordan Poole",
@@ -13522,7 +14087,8 @@
         "teamId": "WAS",
         "rating": 81
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Jorge Garbajosa",
@@ -13535,7 +14101,8 @@
         "teamId": "TOR",
         "rating": 80
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Jose Alvarado",
@@ -13547,7 +14114,8 @@
         "teamId": "NOP",
         "rating": 80
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Jose Calderon",
@@ -13583,7 +14151,8 @@
         "teamId": "CLE",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Josh Giddey",
@@ -13600,7 +14169,8 @@
         "teamId": "CHI",
         "rating": 83
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Josh Hart",
@@ -13625,7 +14195,8 @@
         "teamId": "NYK",
         "rating": 85
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Josh Howard",
@@ -13650,7 +14221,8 @@
         "teamId": "MIN",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Josh Richardson",
@@ -13683,7 +14255,8 @@
         "teamId": "NOP",
         "rating": 78
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Josh Smith",
@@ -13712,7 +14285,8 @@
         "teamId": "NOP",
         "rating": 73
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Jrue Holiday",
@@ -13737,7 +14311,8 @@
         "teamId": "BOS",
         "rating": 89
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Julius Erving",
@@ -13753,7 +14328,8 @@
         "teamId": "BKN",
         "rating": 97
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Julius Randle",
@@ -13778,7 +14354,8 @@
         "teamId": "MIN",
         "rating": 87
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Junior Bridgeman",
@@ -13795,7 +14372,8 @@
         "teamId": "LAC",
         "rating": 80
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Justise Winslow",
@@ -13820,7 +14398,8 @@
         "teamId": "POR",
         "rating": 79
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Jusuf Nurkic",
@@ -13844,7 +14423,8 @@
         "teamId": "CHA",
         "rating": 78
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Juwan Howard",
@@ -13885,7 +14465,8 @@
         "teamId": "MIA",
         "rating": 74
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "K.C. Jones",
@@ -13897,7 +14478,8 @@
         "teamId": "BOS",
         "rating": 84
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Kareem Abdul-Jabbar",
@@ -13913,7 +14495,8 @@
         "teamId": "LAL",
         "rating": 98
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Karl Malone",
@@ -13929,7 +14512,8 @@
         "teamId": "LAL",
         "rating": 81
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Karl-Anthony Towns",
@@ -13946,7 +14530,8 @@
         "teamId": "NYK",
         "rating": 92
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Kawhi Leonard",
@@ -13967,7 +14552,8 @@
         "teamId": "LAC",
         "rating": 95
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Keegan Murray",
@@ -13980,7 +14566,8 @@
         "teamId": "SAC",
         "rating": 83
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Keith Bogans",
@@ -14021,7 +14608,8 @@
         "teamId": "BOS",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Keith Van Horn",
@@ -14050,7 +14638,8 @@
         "teamId": "DAL",
         "rating": 79
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Kel'el Ware",
@@ -14062,7 +14651,8 @@
         "teamId": "MIA",
         "rating": 80
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Keldon Johnson",
@@ -14075,7 +14665,8 @@
         "teamId": "SAS",
         "rating": 83
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Kelly Olynyk",
@@ -14112,7 +14703,8 @@
         "teamId": "NOP",
         "rating": 78
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Kelly Tripucka",
@@ -14133,7 +14725,8 @@
         "teamId": "CHA",
         "rating": 85
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Kemba Walker",
@@ -14157,7 +14750,8 @@
         "teamId": "DAL",
         "rating": 72
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Ken Norman",
@@ -14178,7 +14772,8 @@
         "teamId": "ATL",
         "rating": 80
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Kendall Gill",
@@ -14215,7 +14810,8 @@
         "teamId": "MIL",
         "rating": 74
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Kendrick Perkins",
@@ -14239,7 +14835,8 @@
         "teamId": "NOP",
         "rating": 73
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Kenneth Faried",
@@ -14259,7 +14856,8 @@
         "teamId": "HOU",
         "rating": 79
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Kenny Anderson",
@@ -14303,7 +14901,8 @@
         "teamId": "LAC",
         "rating": 72
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Kenny Gattison",
@@ -14324,7 +14923,8 @@
         "teamId": "MEM",
         "rating": 77
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Kenny Smith",
@@ -14356,7 +14956,8 @@
         "teamId": "DEN",
         "rating": 72
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Kenrich Williams",
@@ -14373,7 +14974,8 @@
         "teamId": "OKC",
         "rating": 80
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Kent Bazemore",
@@ -14402,7 +15004,8 @@
         "teamId": "SAC",
         "rating": 79
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Kentavious Caldwell-Pope",
@@ -14431,7 +15034,8 @@
         "teamId": "ORL",
         "rating": 80
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Kenyon Martin",
@@ -14459,7 +15063,8 @@
         "teamId": "MIL",
         "rating": 73
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Keon Clark",
@@ -14484,7 +15089,8 @@
         "teamId": "UTA",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Keon Ellis",
@@ -14497,7 +15103,8 @@
         "teamId": "SAC",
         "rating": 80
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Kerry Kittles",
@@ -14513,7 +15120,8 @@
         "teamId": "LAC",
         "rating": 75
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Kevin Duckworth",
@@ -14541,7 +15149,8 @@
         "teamId": "LAC",
         "rating": 73
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Kevin Durant",
@@ -14566,7 +15175,8 @@
         "teamId": "PHX",
         "rating": 93
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Kevin Garnett",
@@ -14587,7 +15197,8 @@
         "teamId": "BKN",
         "rating": 77
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Kevin Grevey",
@@ -14604,7 +15215,8 @@
         "teamId": "MIL",
         "rating": 78
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Kevin Huerter",
@@ -14625,7 +15237,8 @@
         "teamId": "CHI",
         "rating": 80
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Kevin Johnson",
@@ -14641,7 +15254,8 @@
         "teamId": "CLE",
         "rating": 76
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Kevin Loughery",
@@ -14662,7 +15276,8 @@
         "teamId": "PHI",
         "rating": 81
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Kevin Love",
@@ -14683,7 +15298,8 @@
         "teamId": "MIA",
         "rating": 77
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Kevin Martin",
@@ -14711,7 +15327,8 @@
         "teamId": "SAS",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Kevin McHale",
@@ -14724,7 +15341,8 @@
         "teamId": "BOS",
         "rating": 94
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Kevin Stacom",
@@ -14745,7 +15363,8 @@
         "teamId": "MIL",
         "rating": 75
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Kevin Willis",
@@ -14786,7 +15405,8 @@
         "teamId": "DAL",
         "rating": 72
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Kevon Looney",
@@ -14799,7 +15419,8 @@
         "teamId": "GSW",
         "rating": 81
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Keyon Dooling",
@@ -14836,7 +15457,8 @@
         "teamId": "MEM",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Keyonte George",
@@ -14849,7 +15471,8 @@
         "teamId": "UTA",
         "rating": 80
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Khris Middleton",
@@ -14870,7 +15493,8 @@
         "teamId": "WAS",
         "rating": 79
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Kiki Vandeweghe",
@@ -14895,7 +15519,8 @@
         "teamId": "LAC",
         "rating": 76
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Kirk Hinrich",
@@ -14916,7 +15541,8 @@
         "teamId": "ATL",
         "rating": 77
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Klay Thompson",
@@ -14933,7 +15559,8 @@
         "teamId": "DAL",
         "rating": 81
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Kobe Bryant",
@@ -14946,7 +15573,8 @@
         "teamId": "LAL",
         "rating": 98
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Kris Humphries",
@@ -14987,7 +15615,8 @@
         "teamId": "ATL",
         "rating": 77
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Kristaps Porzingis",
@@ -15012,7 +15641,8 @@
         "teamId": "BOS",
         "rating": 88
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Kurt Thomas",
@@ -15057,7 +15687,8 @@
         "teamId": "POR",
         "rating": 76
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Kyle Anderson",
@@ -15086,7 +15717,8 @@
         "teamId": "MIA",
         "rating": 78
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Kyle Korver",
@@ -15119,7 +15751,8 @@
         "teamId": "MIL",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Kyle Kuzma",
@@ -15140,7 +15773,8 @@
         "teamId": "MIL",
         "rating": 81
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Kyle Lowry",
@@ -15168,7 +15802,8 @@
         "teamId": "PHI",
         "rating": 77
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Kyle Singler",
@@ -15185,7 +15820,8 @@
         "teamId": "OKC",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Kyrie Irving",
@@ -15210,7 +15846,8 @@
         "teamId": "DAL",
         "rating": 91
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Lamar Odom",
@@ -15235,7 +15872,8 @@
         "teamId": "DAL",
         "rating": 73
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "LaMarcus Aldridge",
@@ -15256,7 +15894,8 @@
         "teamId": "BKN",
         "rating": 79
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "LaMelo Ball",
@@ -15268,7 +15907,8 @@
         "teamId": "CHA",
         "rating": 89
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Lamond Murray",
@@ -15292,7 +15932,8 @@
         "teamId": "BKN",
         "rating": 76
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "LaPhonso Ellis",
@@ -15316,7 +15957,8 @@
         "teamId": "MIA",
         "rating": 76
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Larry Bird",
@@ -15329,7 +15971,8 @@
         "teamId": "BOS",
         "rating": 98
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Larry Costello",
@@ -15345,7 +15988,8 @@
         "teamId": "PHI",
         "rating": 88
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Larry Foust",
@@ -15366,7 +16010,8 @@
         "teamId": "ATL",
         "rating": 80
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Larry Johnson",
@@ -15383,7 +16028,8 @@
         "teamId": "NYK",
         "rating": 84
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Larry Kenon",
@@ -15412,7 +16058,8 @@
         "teamId": "CLE",
         "rating": 74
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Larry Nance",
@@ -15429,7 +16076,8 @@
         "teamId": "CLE",
         "rating": 90
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Larry Nance Jr.",
@@ -15458,7 +16106,8 @@
         "teamId": "ATL",
         "rating": 79
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Larry Siegfried",
@@ -15479,7 +16128,8 @@
         "teamId": "ATL",
         "rating": 77
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Latrell Sprewell",
@@ -15500,7 +16150,8 @@
         "teamId": "MIN",
         "rating": 85
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Lauri Markkanen",
@@ -15521,7 +16172,8 @@
         "teamId": "UTA",
         "rating": 89
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Leandro Barbosa",
@@ -15550,7 +16202,8 @@
         "teamId": "GSW",
         "rating": 79
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "LeBron James",
@@ -15571,7 +16224,8 @@
         "teamId": "LAL",
         "rating": 96
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Ledell Eackles",
@@ -15588,7 +16242,8 @@
         "teamId": "MIA",
         "rating": 77
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Lee Nailon",
@@ -15625,7 +16280,8 @@
         "teamId": "PHI",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Lenny Wilkens",
@@ -15649,7 +16305,8 @@
         "teamId": "POR",
         "rating": 80
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Leon Powe",
@@ -15670,7 +16327,8 @@
         "teamId": "MEM",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Linas Kleiza",
@@ -15687,7 +16345,8 @@
         "teamId": "TOR",
         "rating": 80
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Lionel Hollins",
@@ -15715,7 +16374,8 @@
         "teamId": "HOU",
         "rating": 74
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Lionel Simmons",
@@ -15727,7 +16387,8 @@
         "teamId": "SAC",
         "rating": 85
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Lonnie Shelton",
@@ -15748,7 +16409,8 @@
         "teamId": "CLE",
         "rating": 80
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Lonnie Walker IV",
@@ -15773,7 +16435,8 @@
         "teamId": "PHI",
         "rating": 77
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Lonzo Ball",
@@ -15793,7 +16456,8 @@
         "teamId": "CHI",
         "rating": 83
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Lorenzen Wright",
@@ -15822,7 +16486,8 @@
         "teamId": "CLE",
         "rating": 73
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Lou Hudson",
@@ -15839,7 +16504,8 @@
         "teamId": "LAL",
         "rating": 79
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Lou Williams",
@@ -15872,7 +16538,8 @@
         "teamId": "LAC",
         "rating": 87
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Louie Dampier",
@@ -15885,7 +16552,8 @@
         "teamId": "SAS",
         "rating": 75
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Loy Vaught",
@@ -15909,7 +16577,8 @@
         "teamId": "WAS",
         "rating": 72
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Lu Dort",
@@ -15922,7 +16591,8 @@
         "teamId": "OKC",
         "rating": 82
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Luc Longley",
@@ -15946,7 +16616,8 @@
         "teamId": "NYK",
         "rating": 73
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Lucas Nogueira",
@@ -15958,7 +16629,8 @@
         "teamId": "TOR",
         "rating": 77
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Lucious Harris",
@@ -15983,7 +16655,8 @@
         "teamId": "CLE",
         "rating": 76
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Lucius Allen",
@@ -16007,7 +16680,8 @@
         "teamId": "SAC",
         "rating": 80
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Luis Scola",
@@ -16036,7 +16710,8 @@
         "teamId": "BKN",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Luka Doncic",
@@ -16053,7 +16728,8 @@
         "teamId": "LAL",
         "rating": 95
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Luke Kennard",
@@ -16073,7 +16749,8 @@
         "teamId": "MEM",
         "rating": 81
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Luke Kornet",
@@ -16101,7 +16778,8 @@
         "teamId": "MIL",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Luol Deng",
@@ -16130,7 +16808,8 @@
         "teamId": "MIN",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "M.L. Carr",
@@ -16147,7 +16826,8 @@
         "teamId": "BOS",
         "rating": 81
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Mack Calvin",
@@ -16175,7 +16855,8 @@
         "teamId": "CLE",
         "rating": 74
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Magic Johnson",
@@ -16188,7 +16869,8 @@
         "teamId": "LAL",
         "rating": 98
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Mahmoud Abdul-Rauf",
@@ -16208,7 +16890,8 @@
         "teamId": "MEM",
         "rating": 74
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Malcolm Brogdon",
@@ -16237,7 +16920,8 @@
         "teamId": "WAS",
         "rating": 80
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Malik Beasley",
@@ -16269,7 +16953,8 @@
         "teamId": "DET",
         "rating": 83
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Malik Monk",
@@ -16290,7 +16975,8 @@
         "teamId": "SAC",
         "rating": 85
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Malik Rose",
@@ -16314,7 +17000,8 @@
         "teamId": "OKC",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Manu Ginobili",
@@ -16326,7 +17013,8 @@
         "teamId": "SAS",
         "rating": 92
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Manute Bol",
@@ -16350,7 +17038,8 @@
         "teamId": "MIA",
         "rating": 73
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Marc Gasol",
@@ -16370,7 +17059,8 @@
         "teamId": "LAL",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Marcin Gortat",
@@ -16394,7 +17084,8 @@
         "teamId": "LAC",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Marcus Camby",
@@ -16427,7 +17118,8 @@
         "teamId": "HOU",
         "rating": 75
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Marcus Morris",
@@ -16468,7 +17160,8 @@
         "teamId": "CLE",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Marcus Smart",
@@ -16489,7 +17182,8 @@
         "teamId": "WAS",
         "rating": 78
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Mario Chalmers",
@@ -16505,7 +17199,8 @@
         "teamId": "MEM",
         "rating": 79
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Mario Elie",
@@ -16538,7 +17233,8 @@
         "teamId": "PHX",
         "rating": 76
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Mark Aguirre",
@@ -16559,7 +17255,8 @@
         "teamId": "LAC",
         "rating": 75
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Mark Eaton",
@@ -16571,7 +17268,8 @@
         "teamId": "UTA",
         "rating": 87
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Mark Jackson",
@@ -16607,7 +17305,8 @@
         "teamId": "HOU",
         "rating": 74
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Mark Madsen",
@@ -16624,7 +17323,8 @@
         "teamId": "MIN",
         "rating": 77
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Mark Price",
@@ -16648,7 +17348,8 @@
         "teamId": "ORL",
         "rating": 75
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Mark Williams",
@@ -16660,7 +17361,8 @@
         "teamId": "CHA",
         "rating": 82
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Markelle Fultz",
@@ -16681,7 +17383,8 @@
         "teamId": "SAC",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Markieff Morris",
@@ -16722,7 +17425,8 @@
         "teamId": "DAL",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Marko Jaric",
@@ -16743,7 +17447,8 @@
         "teamId": "MEM",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Marques Johnson",
@@ -16764,7 +17469,8 @@
         "teamId": "GSW",
         "rating": 74
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Martell Webster",
@@ -16785,7 +17491,8 @@
         "teamId": "WAS",
         "rating": 80
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Marvin Williams",
@@ -16810,7 +17517,8 @@
         "teamId": "MIL",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Mason Plumlee",
@@ -16846,7 +17554,8 @@
         "teamId": "PHX",
         "rating": 77
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Matas Buzelis",
@@ -16859,7 +17568,8 @@
         "teamId": "CHI",
         "rating": 80
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Matisse Thybulle",
@@ -16876,7 +17586,8 @@
         "teamId": "POR",
         "rating": 78
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Matt Barnes",
@@ -16921,7 +17632,8 @@
         "teamId": "MEM",
         "rating": 81
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Matt Carroll",
@@ -16946,7 +17658,8 @@
         "teamId": "DAL",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Matt Harpring",
@@ -16971,7 +17684,8 @@
         "teamId": "UTA",
         "rating": 83
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Matthew Dellavedova",
@@ -16992,7 +17706,8 @@
         "teamId": "SAC",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Maurice Cheeks",
@@ -17020,7 +17735,8 @@
         "teamId": "BKN",
         "rating": 74
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Maurice Lucas",
@@ -17053,7 +17769,8 @@
         "teamId": "OKC",
         "rating": 77
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Maurice Taylor",
@@ -17077,7 +17794,8 @@
         "teamId": "SAC",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Max Strus",
@@ -17098,7 +17816,8 @@
         "teamId": "CLE",
         "rating": 82
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Mehmet Okur",
@@ -17119,7 +17838,8 @@
         "teamId": "BKN",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Mel Counts",
@@ -17148,7 +17868,8 @@
         "teamId": "PHI",
         "rating": 76
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Mel Daniels",
@@ -17164,7 +17885,8 @@
         "teamId": "IND",
         "rating": 92
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Metta World Peace",
@@ -17197,7 +17919,8 @@
         "teamId": "NYK",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Michael Adams",
@@ -17221,7 +17944,8 @@
         "teamId": "CHA",
         "rating": 78
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Michael Brooks",
@@ -17242,7 +17966,8 @@
         "teamId": "DEN",
         "rating": 77
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Michael Cooper",
@@ -17255,7 +17980,8 @@
         "teamId": "LAL",
         "rating": 86
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Michael Dickerson",
@@ -17271,7 +17997,8 @@
         "teamId": "MEM",
         "rating": 84
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Michael Finley",
@@ -17296,7 +18023,8 @@
         "teamId": "BOS",
         "rating": 75
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Michael Jordan",
@@ -17313,7 +18041,8 @@
         "teamId": "WAS",
         "rating": 84
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Michael Kidd-Gilchrist",
@@ -17330,7 +18059,8 @@
         "teamId": "DAL",
         "rating": 73
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Michael Olowokandi",
@@ -17350,7 +18080,8 @@
         "teamId": "BOS",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Michael Porter Jr.",
@@ -17363,7 +18094,8 @@
         "teamId": "DEN",
         "rating": 86
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Michael Redd",
@@ -17379,7 +18111,8 @@
         "teamId": "PHX",
         "rating": 77
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Micheal Ray Richardson",
@@ -17400,7 +18133,8 @@
         "teamId": "BKN",
         "rating": 89
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Mickaël Pietrus",
@@ -17429,7 +18163,8 @@
         "teamId": "TOR",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Mickey Johnson",
@@ -17462,7 +18197,8 @@
         "teamId": "GSW",
         "rating": 78
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Mikal Bridges",
@@ -17483,7 +18219,8 @@
         "teamId": "NYK",
         "rating": 86
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Mike Bantom",
@@ -17512,7 +18249,8 @@
         "teamId": "PHI",
         "rating": 77
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Mike Bibby",
@@ -17544,7 +18282,8 @@
         "teamId": "NYK",
         "rating": 73
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Mike Conley",
@@ -17564,7 +18303,8 @@
         "teamId": "MIN",
         "rating": 83
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Mike Dunleavy Jr.",
@@ -17597,7 +18337,8 @@
         "teamId": "ATL",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Mike Gminski",
@@ -17617,7 +18358,8 @@
         "teamId": "CHA",
         "rating": 79
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Mike Miller",
@@ -17654,7 +18396,8 @@
         "teamId": "DEN",
         "rating": 72
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Mike Mitchell",
@@ -17670,7 +18413,8 @@
         "teamId": "SAS",
         "rating": 88
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Mike Newlin",
@@ -17691,7 +18435,8 @@
         "teamId": "NYK",
         "rating": 78
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Mike Riordan",
@@ -17708,7 +18453,8 @@
         "teamId": "WAS",
         "rating": 85
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Mike Scott",
@@ -17732,7 +18478,8 @@
         "teamId": "PHI",
         "rating": 78
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Miles Bridges",
@@ -17745,7 +18492,8 @@
         "teamId": "CHA",
         "rating": 85
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Mirza Teletovic",
@@ -17765,7 +18513,8 @@
         "teamId": "MIL",
         "rating": 77
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Mitch Kupchak",
@@ -17782,7 +18531,8 @@
         "teamId": "LAL",
         "rating": 79
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Mitch Richmond",
@@ -17806,7 +18556,8 @@
         "teamId": "LAL",
         "rating": 74
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Mitchell Robinson",
@@ -17818,7 +18569,8 @@
         "teamId": "NYK",
         "rating": 83
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Mo Bamba",
@@ -17842,7 +18594,8 @@
         "teamId": "LAC",
         "rating": 75
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Mo Williams",
@@ -17878,7 +18631,8 @@
         "teamId": "CHA",
         "rating": 80
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Monta Ellis",
@@ -17903,7 +18657,8 @@
         "teamId": "IND",
         "rating": 80
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Monte Morris",
@@ -17931,7 +18686,8 @@
         "teamId": "PHX",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Montrezl Harrell",
@@ -17964,7 +18720,8 @@
         "teamId": "PHI",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Mookie Blaylock",
@@ -17984,7 +18741,8 @@
         "teamId": "GSW",
         "rating": 79
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Morris Peterson",
@@ -18005,7 +18763,8 @@
         "teamId": "OKC",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Moses Malone",
@@ -18037,7 +18796,8 @@
         "teamId": "SAS",
         "rating": 74
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Moses Moody",
@@ -18050,7 +18810,8 @@
         "teamId": "GSW",
         "rating": 79
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Muggsy Bogues",
@@ -18074,7 +18835,8 @@
         "teamId": "TOR",
         "rating": 77
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Mychal Thompson",
@@ -18095,7 +18857,8 @@
         "teamId": "LAL",
         "rating": 82
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Myles Turner",
@@ -18107,7 +18870,8 @@
         "teamId": "IND",
         "rating": 85
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Nate Archibald",
@@ -18131,7 +18895,8 @@
         "teamId": "MIL",
         "rating": 75
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Nate Bowman",
@@ -18151,7 +18916,8 @@
         "teamId": "LAC",
         "rating": 74
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Nate McMillan",
@@ -18164,7 +18930,8 @@
         "teamId": "OKC",
         "rating": 83
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Nate Robinson",
@@ -18204,7 +18971,8 @@
         "teamId": "NOP",
         "rating": 72
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Nate Thurmond",
@@ -18225,7 +18993,8 @@
         "teamId": "CLE",
         "rating": 79
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Naz Reid",
@@ -18238,7 +19007,8 @@
         "teamId": "MIN",
         "rating": 84
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Nazr Mohammed",
@@ -18278,7 +19048,8 @@
         "teamId": "CHI",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Neal Walk",
@@ -18298,7 +19069,8 @@
         "teamId": "NYK",
         "rating": 76
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Neil Johnston",
@@ -18310,7 +19082,8 @@
         "teamId": "GSW",
         "rating": 93
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Nemanja Bjelica",
@@ -18335,7 +19108,8 @@
         "teamId": "GSW",
         "rating": 79
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Nenad Krstic",
@@ -18355,7 +19129,8 @@
         "teamId": "BOS",
         "rating": 78
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Nene",
@@ -18376,7 +19151,8 @@
         "teamId": "HOU",
         "rating": 80
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Nick Anderson",
@@ -18397,7 +19173,8 @@
         "teamId": "MEM",
         "rating": 75
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Nick Collison",
@@ -18410,7 +19187,8 @@
         "teamId": "OKC",
         "rating": 80
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Nick Van Exel",
@@ -18442,7 +19220,8 @@
         "teamId": "SAS",
         "rating": 75
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Nick Young",
@@ -18475,7 +19254,8 @@
         "teamId": "DEN",
         "rating": 73
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Nickeil Alexander-Walker",
@@ -18496,7 +19276,8 @@
         "teamId": "MIN",
         "rating": 82
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Nicolas Batum",
@@ -18521,7 +19302,8 @@
         "teamId": "PHI",
         "rating": 78
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Nicolas Claxton",
@@ -18533,7 +19315,8 @@
         "teamId": "BKN",
         "rating": 84
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Nikola Jokic",
@@ -18545,7 +19328,8 @@
         "teamId": "DEN",
         "rating": 99
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Nikola Jovic",
@@ -18558,7 +19342,8 @@
         "teamId": "MIA",
         "rating": 80
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Nikola Mirotic",
@@ -18578,7 +19363,8 @@
         "teamId": "MIL",
         "rating": 81
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Nikola Pekovic",
@@ -18590,7 +19376,8 @@
         "teamId": "MIN",
         "rating": 84
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Nikola Vucevic",
@@ -18610,7 +19397,8 @@
         "teamId": "CHI",
         "rating": 86
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Norm Nixon",
@@ -18626,7 +19414,8 @@
         "teamId": "LAC",
         "rating": 87
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Norm Van Lier",
@@ -18646,7 +19435,8 @@
         "teamId": "MIL",
         "rating": 75
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Norman Powell",
@@ -18667,7 +19457,8 @@
         "teamId": "LAC",
         "rating": 86
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "O.J. Mayo",
@@ -18687,7 +19478,8 @@
         "teamId": "MIL",
         "rating": 79
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Obi Toppin",
@@ -18703,7 +19495,8 @@
         "teamId": "IND",
         "rating": 82
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "OG Anunoby",
@@ -18720,7 +19513,8 @@
         "teamId": "NYK",
         "rating": 86
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Onyeka Okongwu",
@@ -18733,7 +19527,8 @@
         "teamId": "ATL",
         "rating": 82
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Orlando Woolridge",
@@ -18770,7 +19565,8 @@
         "teamId": "PHI",
         "rating": 75
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Oscar Robertson",
@@ -18787,7 +19583,8 @@
         "teamId": "MIL",
         "rating": 93
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Otis Birdsong",
@@ -18807,7 +19604,8 @@
         "teamId": "BOS",
         "rating": 76
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Otis Thorpe",
@@ -18848,7 +19646,8 @@
         "teamId": "CHA",
         "rating": 74
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Otto Porter Jr.",
@@ -18877,7 +19676,8 @@
         "teamId": "TOR",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "P.J. Brown",
@@ -18910,7 +19710,8 @@
         "teamId": "BOS",
         "rating": 76
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "P.J. Tucker",
@@ -18947,7 +19748,8 @@
         "teamId": "LAC",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "P.J. Washington",
@@ -18964,7 +19766,8 @@
         "teamId": "DAL",
         "rating": 83
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Paolo Banchero",
@@ -18977,7 +19780,8 @@
         "teamId": "ORL",
         "rating": 90
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Pascal Siakam",
@@ -18994,7 +19798,8 @@
         "teamId": "IND",
         "rating": 89
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Pat Garrity",
@@ -19011,7 +19816,8 @@
         "teamId": "ORL",
         "rating": 80
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Patrick Beverley",
@@ -19048,7 +19854,8 @@
         "teamId": "MIL",
         "rating": 78
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Patrick Ewing",
@@ -19068,7 +19875,8 @@
         "teamId": "ORL",
         "rating": 73
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Patrick McCaw",
@@ -19089,7 +19897,8 @@
         "teamId": "TOR",
         "rating": 71
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Patrick Patterson",
@@ -19122,7 +19931,8 @@
         "teamId": "POR",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Patty Mills",
@@ -19158,7 +19968,8 @@
         "teamId": "LAC",
         "rating": 73
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Pau Gasol",
@@ -19187,7 +19998,8 @@
         "teamId": "MIL",
         "rating": 72
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Paul Arizin",
@@ -19200,7 +20012,8 @@
         "teamId": "GSW",
         "rating": 94
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Paul George",
@@ -19225,7 +20038,8 @@
         "teamId": "PHI",
         "rating": 83
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Paul Millsap",
@@ -19253,7 +20067,8 @@
         "teamId": "PHI",
         "rating": 72
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Paul Pierce",
@@ -19278,7 +20093,8 @@
         "teamId": "LAC",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Paul Pressey",
@@ -19299,7 +20115,8 @@
         "teamId": "GSW",
         "rating": 74
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Paul Seymour",
@@ -19312,7 +20129,8 @@
         "teamId": "PHI",
         "rating": 86
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Paul Silas",
@@ -19341,7 +20159,8 @@
         "teamId": "OKC",
         "rating": 81
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Paul Westphal",
@@ -19366,7 +20185,8 @@
         "teamId": "NYK",
         "rating": 79
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Payton Pritchard",
@@ -19378,7 +20198,8 @@
         "teamId": "BOS",
         "rating": 84
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Peja Stojakovic",
@@ -19406,7 +20227,8 @@
         "teamId": "DAL",
         "rating": 79
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Penny Hardaway",
@@ -19431,7 +20253,8 @@
         "teamId": "MIA",
         "rating": 72
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Pervis Ellison",
@@ -19456,7 +20279,8 @@
         "teamId": "OKC",
         "rating": 73
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Pete Maravich",
@@ -19477,7 +20301,8 @@
         "teamId": "BOS",
         "rating": 76
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Phil Chenier",
@@ -19497,7 +20322,8 @@
         "teamId": "GSW",
         "rating": 74
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Phil Ford",
@@ -19521,7 +20347,8 @@
         "teamId": "HOU",
         "rating": 75
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Pooh Richardson",
@@ -19541,7 +20368,8 @@
         "teamId": "LAC",
         "rating": 81
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Precious Achiuwa",
@@ -19562,7 +20390,8 @@
         "teamId": "NYK",
         "rating": 80
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Purvis Short",
@@ -19583,7 +20412,8 @@
         "teamId": "BKN",
         "rating": 76
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Quentin Grimes",
@@ -19608,7 +20438,8 @@
         "teamId": "PHI",
         "rating": 82
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Quentin Richardson",
@@ -19637,7 +20468,8 @@
         "teamId": "ORL",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Quinn Buckner",
@@ -19657,7 +20489,8 @@
         "teamId": "IND",
         "rating": 77
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Quintin Dailey",
@@ -19677,7 +20510,8 @@
         "teamId": "OKC",
         "rating": 77
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Raef LaFrentz",
@@ -19702,7 +20536,8 @@
         "teamId": "POR",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Rafer Alston",
@@ -19734,7 +20569,8 @@
         "teamId": "BKN",
         "rating": 78
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Raja Bell",
@@ -19766,7 +20602,8 @@
         "teamId": "GSW",
         "rating": 79
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Rajon Rondo",
@@ -19810,7 +20647,8 @@
         "teamId": "CLE",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Ralph Sampson",
@@ -19835,7 +20673,8 @@
         "teamId": "WAS",
         "rating": 72
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Ralph Simpson",
@@ -19860,7 +20699,8 @@
         "teamId": "BKN",
         "rating": 75
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Ramon Sessions",
@@ -19900,7 +20740,8 @@
         "teamId": "NYK",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Randy Foye",
@@ -19937,7 +20778,8 @@
         "teamId": "BKN",
         "rating": 77
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Randy Smith",
@@ -19962,7 +20804,8 @@
         "teamId": "ATL",
         "rating": 75
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Rashard Lewis",
@@ -19987,7 +20830,8 @@
         "teamId": "MIA",
         "rating": 76
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Rasheed Wallace",
@@ -20020,7 +20864,8 @@
         "teamId": "NYK",
         "rating": 73
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Rasho Nesterovic",
@@ -20044,7 +20889,8 @@
         "teamId": "IND",
         "rating": 78
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Rasual Butler",
@@ -20085,7 +20931,8 @@
         "teamId": "SAS",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Ray Allen",
@@ -20109,7 +20956,8 @@
         "teamId": "MIA",
         "rating": 83
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Ray Scott",
@@ -20126,7 +20974,8 @@
         "teamId": "WAS",
         "rating": 84
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Ray Williams",
@@ -20159,7 +21008,8 @@
         "teamId": "SAS",
         "rating": 75
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Raymond Felton",
@@ -20195,7 +21045,8 @@
         "teamId": "OKC",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Reed Sheppard",
@@ -20208,7 +21059,8 @@
         "teamId": "HOU",
         "rating": 79
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Reggie Jackson",
@@ -20236,7 +21088,8 @@
         "teamId": "PHI",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Reggie Lewis",
@@ -20249,7 +21102,8 @@
         "teamId": "BOS",
         "rating": 89
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Reggie Miller",
@@ -20261,7 +21115,8 @@
         "teamId": "IND",
         "rating": 94
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Reggie Theus",
@@ -20290,7 +21145,8 @@
         "teamId": "BKN",
         "rating": 80
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Rex Chapman",
@@ -20314,7 +21170,8 @@
         "teamId": "PHX",
         "rating": 83
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Richard Jefferson",
@@ -20354,7 +21211,8 @@
         "teamId": "DEN",
         "rating": 72
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Richie Guerin",
@@ -20371,7 +21229,8 @@
         "teamId": "ATL",
         "rating": 85
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Rick Barry",
@@ -20387,7 +21246,8 @@
         "teamId": "HOU",
         "rating": 82
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Rick Fox",
@@ -20404,7 +21264,8 @@
         "teamId": "LAL",
         "rating": 82
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Rick Mahorn",
@@ -20429,7 +21290,8 @@
         "teamId": "BKN",
         "rating": 77
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Ricky Davis",
@@ -20462,7 +21324,8 @@
         "teamId": "LAC",
         "rating": 77
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Ricky Pierce",
@@ -20502,7 +21365,8 @@
         "teamId": "CHA",
         "rating": 75
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Ricky Rubio",
@@ -20526,7 +21390,8 @@
         "teamId": "CLE",
         "rating": 82
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Ricky Sobers",
@@ -20555,7 +21420,8 @@
         "teamId": "OKC",
         "rating": 77
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Rik Smits",
@@ -20567,7 +21433,8 @@
         "teamId": "IND",
         "rating": 88
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Rip Hamilton",
@@ -20587,7 +21454,8 @@
         "teamId": "CHI",
         "rating": 79
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "RJ Barrett",
@@ -20604,7 +21472,8 @@
         "teamId": "TOR",
         "rating": 85
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Robert Covington",
@@ -20633,7 +21502,8 @@
         "teamId": "LAC",
         "rating": 79
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Robert Horry",
@@ -20658,7 +21528,8 @@
         "teamId": "SAS",
         "rating": 81
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Robert Parish",
@@ -20682,7 +21553,8 @@
         "teamId": "CHI",
         "rating": 74
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Robert Williams III",
@@ -20698,7 +21570,8 @@
         "teamId": "POR",
         "rating": 80
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Robin Lopez",
@@ -20742,7 +21615,8 @@
         "teamId": "CLE",
         "rating": 73
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Rod Higgins",
@@ -20779,7 +21653,8 @@
         "teamId": "CLE",
         "rating": 74
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Rod Strickland",
@@ -20819,7 +21694,8 @@
         "teamId": "HOU",
         "rating": 74
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Rodney Hood",
@@ -20852,7 +21728,8 @@
         "teamId": "LAC",
         "rating": 73
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Rodney Stuckey",
@@ -20869,7 +21746,8 @@
         "teamId": "IND",
         "rating": 82
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Roger Brown",
@@ -20882,7 +21760,8 @@
         "teamId": "IND",
         "rating": 90
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Rolando Blackman",
@@ -20898,7 +21777,8 @@
         "teamId": "NYK",
         "rating": 78
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Ron Boone",
@@ -20919,7 +21799,8 @@
         "teamId": "UTA",
         "rating": 81
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Ron Harper",
@@ -20944,31 +21825,8 @@
         "teamId": "LAL",
         "rating": 79
       }
-    ]
-  },
-  {
-    "name": "Ron Seikaly",
-    "positions": [
-      "C"
     ],
-    "teams": [
-      {
-        "teamId": "MIA",
-        "rating": 86
-      },
-      {
-        "teamId": "GSW",
-        "rating": 83
-      },
-      {
-        "teamId": "ORL",
-        "rating": 83
-      },
-      {
-        "teamId": "BKN",
-        "rating": 75
-      }
-    ]
+    "era": "90s"
   },
   {
     "name": "Ronny Turiaf",
@@ -21005,7 +21863,8 @@
         "teamId": "MIN",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Rony Seikaly",
@@ -21029,7 +21888,8 @@
         "teamId": "BKN",
         "rating": 75
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Rory Sparrow",
@@ -21065,7 +21925,8 @@
         "teamId": "LAL",
         "rating": 74
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Roy Hibbert",
@@ -21089,7 +21950,8 @@
         "teamId": "DEN",
         "rating": 72
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Roy Tarpley",
@@ -21102,7 +21964,8 @@
         "teamId": "DAL",
         "rating": 87
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Royce O'Neale",
@@ -21123,7 +21986,8 @@
         "teamId": "PHX",
         "rating": 80
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Rudy Fernandez",
@@ -21140,7 +22004,8 @@
         "teamId": "DEN",
         "rating": 78
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Rudy Gay",
@@ -21169,7 +22034,8 @@
         "teamId": "UTA",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Rudy Gobert",
@@ -21185,7 +22051,8 @@
         "teamId": "MIN",
         "rating": 89
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Rudy LaRusso",
@@ -21202,7 +22069,8 @@
         "teamId": "GSW",
         "rating": 86
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Rudy Tomjanovich",
@@ -21215,7 +22083,8 @@
         "teamId": "HOU",
         "rating": 90
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Rui Hachimura",
@@ -21232,7 +22101,8 @@
         "teamId": "LAL",
         "rating": 82
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Russell Westbrook",
@@ -21264,7 +22134,8 @@
         "teamId": "DEN",
         "rating": 79
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Ryan Anderson",
@@ -21296,7 +22167,8 @@
         "teamId": "MIA",
         "rating": 73
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Ryan Gomes",
@@ -21321,7 +22193,8 @@
         "teamId": "OKC",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Sam Cassell",
@@ -21361,7 +22234,8 @@
         "teamId": "BOS",
         "rating": 77
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Sam Hauser",
@@ -21374,7 +22248,8 @@
         "teamId": "BOS",
         "rating": 80
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Sam Jones",
@@ -21386,7 +22261,8 @@
         "teamId": "BOS",
         "rating": 93
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Sam Lacey",
@@ -21406,7 +22282,8 @@
         "teamId": "CLE",
         "rating": 74
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Sam Mitchell",
@@ -21423,7 +22300,8 @@
         "teamId": "IND",
         "rating": 79
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Sam Perkins",
@@ -21448,7 +22326,8 @@
         "teamId": "IND",
         "rating": 79
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Sam Vincent",
@@ -21473,7 +22352,8 @@
         "teamId": "ORL",
         "rating": 81
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Samuel Dalembert",
@@ -21505,7 +22385,8 @@
         "teamId": "NYK",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Santi Aldama",
@@ -21518,7 +22399,8 @@
         "teamId": "MEM",
         "rating": 81
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Satch Sanders",
@@ -21531,7 +22413,8 @@
         "teamId": "BOS",
         "rating": 84
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Scoot Henderson",
@@ -21543,7 +22426,8 @@
         "teamId": "POR",
         "rating": 80
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Scot Pollard",
@@ -21572,7 +22456,8 @@
         "teamId": "BOS",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Scott Skiles",
@@ -21600,7 +22485,8 @@
         "teamId": "PHI",
         "rating": 76
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Scott Wedman",
@@ -21621,7 +22507,8 @@
         "teamId": "BOS",
         "rating": 82
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Scottie Barnes",
@@ -21634,7 +22521,8 @@
         "teamId": "TOR",
         "rating": 88
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Scottie Pippen",
@@ -21655,7 +22543,8 @@
         "teamId": "POR",
         "rating": 85
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Sean Elliott",
@@ -21671,7 +22560,8 @@
         "teamId": "DET",
         "rating": 80
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Sean May",
@@ -21683,7 +22573,8 @@
         "teamId": "CHA",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Serge Ibaka",
@@ -21712,7 +22603,8 @@
         "teamId": "MIL",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Seth Curry",
@@ -21757,7 +22649,8 @@
         "teamId": "CHA",
         "rating": 79
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Shabazz Muhammad",
@@ -21774,7 +22667,8 @@
         "teamId": "MIL",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Shaedon Sharpe",
@@ -21787,7 +22681,8 @@
         "teamId": "POR",
         "rating": 83
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Shai Gilgeous-Alexander",
@@ -21804,7 +22699,8 @@
         "teamId": "LAC",
         "rating": 81
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Shandon Anderson",
@@ -21829,7 +22725,8 @@
         "teamId": "MIA",
         "rating": 76
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Shane Battier",
@@ -21850,7 +22747,8 @@
         "teamId": "MIA",
         "rating": 82
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Shane Larkin",
@@ -21874,7 +22772,8 @@
         "teamId": "BOS",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Shaquille O'Neal",
@@ -21906,7 +22805,8 @@
         "teamId": "BOS",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Shareef Abdur-Rahim",
@@ -21931,7 +22831,8 @@
         "teamId": "SAC",
         "rating": 80
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Shaun Livingston",
@@ -21976,7 +22877,8 @@
         "teamId": "GSW",
         "rating": 81
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Shawn Bradley",
@@ -21996,7 +22898,8 @@
         "teamId": "DAL",
         "rating": 80
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Shawn Kemp",
@@ -22021,7 +22924,8 @@
         "teamId": "ORL",
         "rating": 74
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Shawn Marion",
@@ -22050,7 +22954,8 @@
         "teamId": "CLE",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Sherman Douglas",
@@ -22078,7 +22983,8 @@
         "teamId": "LAC",
         "rating": 77
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Sidney Moncrief",
@@ -22095,7 +23001,8 @@
         "teamId": "ATL",
         "rating": 74
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Sidney Wicks",
@@ -22116,7 +23023,8 @@
         "teamId": "LAC",
         "rating": 79
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Slater Martin",
@@ -22132,7 +23040,8 @@
         "teamId": "ATL",
         "rating": 87
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Sleepy Floyd",
@@ -22156,7 +23065,8 @@
         "teamId": "SAS",
         "rating": 76
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Slick Watts",
@@ -22176,7 +23086,8 @@
         "teamId": "HOU",
         "rating": 77
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Sonny Weems",
@@ -22201,7 +23112,8 @@
         "teamId": "PHI",
         "rating": 73
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Speedy Claxton",
@@ -22229,7 +23141,8 @@
         "teamId": "ATL",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Spencer Dinwiddie",
@@ -22258,7 +23171,8 @@
         "teamId": "LAL",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Spencer Haywood",
@@ -22291,7 +23205,8 @@
         "teamId": "WAS",
         "rating": 75
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Spud Webb",
@@ -22315,7 +23230,8 @@
         "teamId": "ORL",
         "rating": 73
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Stacey Augmon",
@@ -22348,7 +23264,8 @@
         "teamId": "ORL",
         "rating": 75
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Stacey King",
@@ -22377,7 +23294,8 @@
         "teamId": "DAL",
         "rating": 72
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Stephen Curry",
@@ -22389,7 +23307,8 @@
         "teamId": "GSW",
         "rating": 99
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Stephen Jackson",
@@ -22430,7 +23349,8 @@
         "teamId": "LAC",
         "rating": 72
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Stephon Castle",
@@ -22443,7 +23363,8 @@
         "teamId": "SAS",
         "rating": 83
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Stephon Marbury",
@@ -22471,7 +23392,8 @@
         "teamId": "BOS",
         "rating": 72
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Steve Blake",
@@ -22511,7 +23433,8 @@
         "teamId": "DET",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Steve Francis",
@@ -22532,7 +23455,8 @@
         "teamId": "NYK",
         "rating": 79
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Steve Hawes",
@@ -22557,7 +23481,8 @@
         "teamId": "OKC",
         "rating": 76
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Steve Kerr",
@@ -22589,7 +23514,8 @@
         "teamId": "POR",
         "rating": 75
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Steve Nash",
@@ -22609,7 +23535,8 @@
         "teamId": "LAL",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Steve Smith",
@@ -22641,7 +23568,8 @@
         "teamId": "CHA",
         "rating": 74
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Steven Adams",
@@ -22665,7 +23593,8 @@
         "teamId": "HOU",
         "rating": 78
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Stromile Swift",
@@ -22686,7 +23615,8 @@
         "teamId": "PHX",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Swen Nater",
@@ -22706,7 +23636,8 @@
         "teamId": "LAL",
         "rating": 76
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "T.J. Ford",
@@ -22730,7 +23661,8 @@
         "teamId": "SAS",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "T.J. McConnell",
@@ -22746,7 +23678,8 @@
         "teamId": "IND",
         "rating": 83
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Taj Gibson",
@@ -22783,7 +23716,8 @@
         "teamId": "CHA",
         "rating": 72
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Tari Eason",
@@ -22796,7 +23730,8 @@
         "teamId": "HOU",
         "rating": 82
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Taylor Hendricks",
@@ -22808,7 +23743,8 @@
         "teamId": "UTA",
         "rating": 78
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Tayshaun Prince",
@@ -22832,7 +23768,8 @@
         "teamId": "MIN",
         "rating": 73
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Terance Mann",
@@ -22849,7 +23786,8 @@
         "teamId": "ATL",
         "rating": 78
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Terrell Brandon",
@@ -22869,7 +23807,8 @@
         "teamId": "MIN",
         "rating": 88
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Terrence Ross",
@@ -22890,7 +23829,8 @@
         "teamId": "PHX",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Terry Catledge",
@@ -22911,7 +23851,8 @@
         "teamId": "ORL",
         "rating": 85
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Terry Cummings",
@@ -22944,7 +23885,8 @@
         "teamId": "GSW",
         "rating": 75
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Terry Dischinger",
@@ -22965,7 +23907,8 @@
         "teamId": "POR",
         "rating": 75
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Terry Porter",
@@ -22989,7 +23932,8 @@
         "teamId": "SAS",
         "rating": 78
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Terry Rozier",
@@ -23010,7 +23954,8 @@
         "teamId": "MIA",
         "rating": 80
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Thabo Sefolosha",
@@ -23039,7 +23984,8 @@
         "teamId": "HOU",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Thaddeus Young",
@@ -23080,7 +24026,8 @@
         "teamId": "PHX",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Theo Ratliff",
@@ -23125,7 +24072,8 @@
         "teamId": "LAL",
         "rating": 74
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Thurl Bailey",
@@ -23142,7 +24090,8 @@
         "teamId": "MIN",
         "rating": 81
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Tiago Splitter",
@@ -23162,7 +24111,8 @@
         "teamId": "PHI",
         "rating": 73
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Tim Duncan",
@@ -23175,7 +24125,8 @@
         "teamId": "SAS",
         "rating": 98
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Tim Hardaway",
@@ -23203,7 +24154,8 @@
         "teamId": "IND",
         "rating": 74
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Tim Hardaway Jr.",
@@ -23228,7 +24180,8 @@
         "teamId": "DET",
         "rating": 82
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Tim Thomas",
@@ -23265,7 +24218,8 @@
         "teamId": "DAL",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Timofey Mozgov",
@@ -23293,31 +24247,8 @@
         "teamId": "BKN",
         "rating": 76
       }
-    ]
-  },
-  {
-    "name": "Tiny Archibald",
-    "positions": [
-      "PG"
     ],
-    "teams": [
-      {
-        "teamId": "SAC",
-        "rating": 95
-      },
-      {
-        "teamId": "BKN",
-        "rating": 84
-      },
-      {
-        "teamId": "BOS",
-        "rating": 88
-      },
-      {
-        "teamId": "MIL",
-        "rating": 75
-      }
-    ]
+    "era": "2000s-2010s"
   },
   {
     "name": "Tobias Harris",
@@ -23346,7 +24277,8 @@
         "teamId": "PHI",
         "rating": 85
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Todd MacCulloch",
@@ -23362,7 +24294,8 @@
         "teamId": "BKN",
         "rating": 80
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Tom Boerwinkle",
@@ -23374,7 +24307,8 @@
         "teamId": "CHI",
         "rating": 83
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Tom Chambers",
@@ -23407,7 +24341,8 @@
         "teamId": "PHI",
         "rating": 71
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Tom Gola",
@@ -23424,7 +24359,8 @@
         "teamId": "NYK",
         "rating": 82
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Tom Gugliotta",
@@ -23461,7 +24397,8 @@
         "teamId": "ATL",
         "rating": 73
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Tom Heinsohn",
@@ -23474,7 +24411,8 @@
         "teamId": "BOS",
         "rating": 91
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Tom Meschery",
@@ -23491,7 +24429,8 @@
         "teamId": "OKC",
         "rating": 83
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Tom Van Arsdale",
@@ -23520,7 +24459,8 @@
         "teamId": "PHX",
         "rating": 79
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Tomas Satoransky",
@@ -23545,7 +24485,8 @@
         "teamId": "SAS",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Toni Kukoc",
@@ -23570,7 +24511,8 @@
         "teamId": "MIL",
         "rating": 80
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Tony Allen",
@@ -23591,7 +24533,8 @@
         "teamId": "NOP",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Tony Battie",
@@ -23620,7 +24563,8 @@
         "teamId": "PHI",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Tony Campbell",
@@ -23653,7 +24597,8 @@
         "teamId": "CLE",
         "rating": 74
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Tony Delk",
@@ -23694,7 +24639,8 @@
         "teamId": "DET",
         "rating": 75
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Tony Parker",
@@ -23710,7 +24656,8 @@
         "teamId": "CHA",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Toumani Camara",
@@ -23723,7 +24670,8 @@
         "teamId": "POR",
         "rating": 81
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Tracy McGrady",
@@ -23760,7 +24708,8 @@
         "teamId": "SAS",
         "rating": 70
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Tracy Murray",
@@ -23792,7 +24741,8 @@
         "teamId": "LAL",
         "rating": 73
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Trae Young",
@@ -23804,7 +24754,8 @@
         "teamId": "ATL",
         "rating": 92
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Travis Outlaw",
@@ -23829,7 +24780,8 @@
         "teamId": "SAC",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Tre Jones",
@@ -23845,7 +24797,8 @@
         "teamId": "CHI",
         "rating": 79
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Tre Mann",
@@ -23862,7 +24815,8 @@
         "teamId": "CHA",
         "rating": 80
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Tree Rollins",
@@ -23890,7 +24844,8 @@
         "teamId": "ORL",
         "rating": 74
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Trent Tucker",
@@ -23910,7 +24865,8 @@
         "teamId": "CHI",
         "rating": 76
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Trenton Hassell",
@@ -23935,7 +24891,8 @@
         "teamId": "BKN",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Trevor Ariza",
@@ -23984,7 +24941,8 @@
         "teamId": "MIA",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Trevor Booker",
@@ -24012,7 +24970,8 @@
         "teamId": "IND",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Trey Burke",
@@ -24040,7 +24999,8 @@
         "teamId": "PHI",
         "rating": 77
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Trey Lyles",
@@ -24069,7 +25029,8 @@
         "teamId": "SAC",
         "rating": 79
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Trey Murphy III",
@@ -24082,7 +25043,8 @@
         "teamId": "NOP",
         "rating": 84
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Tristan Thompson",
@@ -24115,7 +25077,8 @@
         "teamId": "LAL",
         "rating": 72
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Troy Hudson",
@@ -24143,7 +25106,8 @@
         "teamId": "GSW",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Troy Murphy",
@@ -24172,7 +25136,8 @@
         "teamId": "LAL",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Truck Robinson",
@@ -24201,7 +25166,8 @@
         "teamId": "NYK",
         "rating": 80
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Ty Lawson",
@@ -24229,7 +25195,8 @@
         "teamId": "WAS",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Tyler Herro",
@@ -24242,7 +25209,8 @@
         "teamId": "MIA",
         "rating": 87
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Tyreke Evans",
@@ -24267,7 +25235,8 @@
         "teamId": "IND",
         "rating": 78
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Tyrese Haliburton",
@@ -24283,7 +25252,8 @@
         "teamId": "IND",
         "rating": 92
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Tyrese Maxey",
@@ -24296,7 +25266,8 @@
         "teamId": "PHI",
         "rating": 90
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Tyson Chandler",
@@ -24336,7 +25307,8 @@
         "teamId": "HOU",
         "rating": 73
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Tyus Jones",
@@ -24360,7 +25332,8 @@
         "teamId": "PHX",
         "rating": 81
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Udonis Haslem",
@@ -24373,7 +25346,8 @@
         "teamId": "MIA",
         "rating": 83
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Vern Fleming",
@@ -24389,7 +25363,8 @@
         "teamId": "BKN",
         "rating": 74
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Vern Mikkelsen",
@@ -24402,7 +25377,8 @@
         "teamId": "LAL",
         "rating": 90
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Vernon Maxwell",
@@ -24446,7 +25422,8 @@
         "teamId": "DAL",
         "rating": 73
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Victor Oladipo",
@@ -24475,7 +25452,8 @@
         "teamId": "MIA",
         "rating": 78
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Victor Wembanyama",
@@ -24488,7 +25466,8 @@
         "teamId": "SAS",
         "rating": 94
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Vin Baker",
@@ -24521,7 +25500,8 @@
         "teamId": "LAC",
         "rating": 72
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Vince Carter",
@@ -24562,7 +25542,8 @@
         "teamId": "ATL",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Vinnie Johnson",
@@ -24583,7 +25564,8 @@
         "teamId": "SAS",
         "rating": 76
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Vinny Del Negro",
@@ -24612,7 +25594,8 @@
         "teamId": "PHX",
         "rating": 74
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Vlade Divac",
@@ -24632,7 +25615,8 @@
         "teamId": "SAC",
         "rating": 88
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Voshon Lenard",
@@ -24656,7 +25640,8 @@
         "teamId": "POR",
         "rating": 74
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Walker Kessler",
@@ -24668,7 +25653,8 @@
         "teamId": "UTA",
         "rating": 83
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Wally Szczerbiak",
@@ -24693,7 +25679,8 @@
         "teamId": "CLE",
         "rating": 79
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Walt Bellamy",
@@ -24721,7 +25708,8 @@
         "teamId": "UTA",
         "rating": 74
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Walt Frazier",
@@ -24737,7 +25725,8 @@
         "teamId": "CLE",
         "rating": 79
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Walt Hazzard",
@@ -24765,7 +25754,8 @@
         "teamId": "GSW",
         "rating": 77
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Walt Williams",
@@ -24798,7 +25788,8 @@
         "teamId": "DAL",
         "rating": 76
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Walter Davis",
@@ -24819,7 +25810,8 @@
         "teamId": "POR",
         "rating": 76
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Walter McCarty",
@@ -24844,7 +25836,8 @@
         "teamId": "LAC",
         "rating": 74
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Wayman Tisdale",
@@ -24865,7 +25858,8 @@
         "teamId": "PHX",
         "rating": 80
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Wayne Embry",
@@ -24885,7 +25879,8 @@
         "teamId": "MIL",
         "rating": 81
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Wendell Carter Jr.",
@@ -24902,7 +25897,8 @@
         "teamId": "ORL",
         "rating": 83
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Wes Unseld",
@@ -24915,7 +25911,8 @@
         "teamId": "WAS",
         "rating": 94
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Wesley Matthews",
@@ -24956,7 +25953,8 @@
         "teamId": "ATL",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Wesley Person",
@@ -24993,7 +25991,8 @@
         "teamId": "DEN",
         "rating": 74
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Wilbur Holland",
@@ -25010,7 +26009,8 @@
         "teamId": "CHI",
         "rating": 81
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Will Barton",
@@ -25035,7 +26035,8 @@
         "teamId": "TOR",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Will Perdue",
@@ -25055,7 +26056,8 @@
         "teamId": "POR",
         "rating": 74
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Willie Anderson",
@@ -25080,7 +26082,8 @@
         "teamId": "MIA",
         "rating": 75
       }
-    ]
+    ],
+    "era": "90s"
   },
   {
     "name": "Willie Wise",
@@ -25100,7 +26103,8 @@
         "teamId": "OKC",
         "rating": 77
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Willis Reed",
@@ -25113,7 +26117,8 @@
         "teamId": "NYK",
         "rating": 95
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Wilson Chandler",
@@ -25142,7 +26147,8 @@
         "teamId": "BKN",
         "rating": 76
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Wilt Chamberlain",
@@ -25162,7 +26168,8 @@
         "teamId": "LAL",
         "rating": 94
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "World B. Free",
@@ -25191,7 +26198,8 @@
         "teamId": "HOU",
         "rating": 74
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Xavier McDaniel",
@@ -25220,7 +26228,8 @@
         "teamId": "BKN",
         "rating": 75
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Yao Ming",
@@ -25232,7 +26241,8 @@
         "teamId": "HOU",
         "rating": 93
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Yi Jianlian",
@@ -25257,7 +26267,8 @@
         "teamId": "DAL",
         "rating": 74
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Yves Missi",
@@ -25269,7 +26280,8 @@
         "teamId": "NOP",
         "rating": 79
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Zaccharie Risacher",
@@ -25281,7 +26293,8 @@
         "teamId": "ATL",
         "rating": 80
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Zach Edey",
@@ -25293,7 +26306,8 @@
         "teamId": "MEM",
         "rating": 81
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Zach LaVine",
@@ -25314,7 +26328,8 @@
         "teamId": "SAC",
         "rating": 85
       }
-    ]
+    ],
+    "era": "Modern"
   },
   {
     "name": "Zach Randolph",
@@ -25342,7 +26357,8 @@
         "teamId": "SAC",
         "rating": 77
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Zaza Pachulia",
@@ -25374,7 +26390,8 @@
         "teamId": "DET",
         "rating": 75
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Zelmo Beaty",
@@ -25390,7 +26407,8 @@
         "teamId": "LAL",
         "rating": 76
       }
-    ]
+    ],
+    "era": "Classic"
   },
   {
     "name": "Zion Williamson",
@@ -25402,7 +26420,8 @@
         "teamId": "NOP",
         "rating": 91
       }
-    ]
+    ],
+    "era": "2000s-2010s"
   },
   {
     "name": "Zydrunas Ilgauskas",
@@ -25418,6 +26437,7 @@
         "teamId": "MIA",
         "rating": 74
       }
-    ]
+    ],
+    "era": "90s"
   }
 ]
